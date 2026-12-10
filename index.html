@@ -1,0 +1,1763 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>DR Cognitive Tech Academy Private Limited | Empowering Young Minds through STEM & Innovation</title>
+    <meta name="description" content="DR Cognitive Tech Academy Private Limited offers 1-Day Hands-On Robotics, IoT, Embedded Systems, Drone Technology, and Applied AI Workshops, DIY STEM Projects (Class 5-12), and Drone Training Kits aligned with NEP 2020 & Industry 4.0.">
+    
+    <!-- Google Fonts: Plus Jakarta Sans & Inter -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Plus+Jakarta+Sans:wght@500;600;700;800&display=swap" rel="stylesheet">
+    
+    <!-- Font Awesome 6 Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    
+    <!-- Tailwind CSS via CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        sans: ['Inter', 'sans-serif'],
+                        heading: ['Plus Jakarta Sans', 'sans-serif'],
+                    },
+                    colors: {
+                        navy: {
+                            950: '#071426',
+                            900: '#0B1F3A',
+                            800: '#132C50',
+                            700: '#1E3A63',
+                        },
+                        royal: {
+                            600: '#1D5FD1',
+                            700: '#164BB0',
+                        },
+                        cyanbrand: {
+                            400: '#38BDF8',
+                            500: '#00B4D8',
+                            600: '#0096B4',
+                        },
+                        amberbrand: {
+                            400: '#FBBF24',
+                            500: '#F59E0B',
+                            600: '#EA580C',
+                            700: '#C2410C',
+                        }
+                    },
+                    boxShadow: {
+                        'soft': '0 12px 40px -10px rgba(11, 31, 58, 0.10)',
+                        'card': '0 4px 20px -2px rgba(11, 31, 58, 0.06)',
+                    }
+                }
+            }
+        }
+    </script>
+
+    <!-- Custom Utilities for Smooth Animations, Dropdowns & Print -->
+    <style>
+        body {
+            font-family: 'Inter', sans-serif;
+            color: #1E293B;
+            background-color: #FFFFFF;
+            overflow-x: hidden;
+        }
+        h1, h2, h3, h4, h5, h6 {
+            font-family: 'Plus Jakarta Sans', sans-serif;
+        }
+        .reveal {
+            opacity: 0;
+            transform: translateY(22px);
+            transition: opacity 0.6s ease-out, transform 0.6s ease-out;
+        }
+        .reveal.active {
+            opacity: 1;
+            transform: translateY(0);
+        }
+        /* Desktop Hover Dropdown */
+        .nav-dropdown-group:hover .nav-dropdown-menu {
+            opacity: 1;
+            visibility: visible;
+            transform: translateY(0);
+        }
+        .nav-dropdown-menu {
+            opacity: 0;
+            visibility: hidden;
+            transform: translateY(8px);
+            transition: all 0.2s ease;
+        }
+        /* Print Styles for Proposal Summary Modal */
+        @media print {
+            body * {
+                visibility: hidden;
+            }
+            #printSummaryArea, #printSummaryArea * {
+                visibility: visible;
+            }
+            #printSummaryArea {
+                position: absolute;
+                left: 0;
+                top: 0;
+                width: 100%;
+                padding: 24px;
+                background: white;
+                color: black;
+                border: none;
+                box-shadow: none;
+            }
+            .no-print {
+                display: none !important;
+            }
+        }
+    </style>
+</head>
+<body class="antialiased selection:bg-cyanbrand-500 selection:text-white">
+
+    <!-- 1. TOP CORPORATE UTILITY BAR -->
+    <div class="bg-navy-950 text-slate-300 text-xs sm:text-sm border-b border-navy-800">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-2.5 flex flex-col md:flex-row items-center justify-between gap-2">
+            <div class="flex flex-wrap items-center justify-center md:justify-start gap-x-5 gap-y-1">
+                <span class="inline-flex items-center gap-1.5 text-slate-200 font-medium">
+                    <i class="fa-solid fa-building-shield text-amberbrand-500"></i>
+                    <span>CIN: U43299UP2024PTC208177</span>
+                </span>
+                <a href="tel:+919889866301" class="inline-flex items-center gap-1.5 hover:text-cyanbrand-500 transition-colors">
+                    <i class="fa-solid fa-phone text-cyanbrand-500"></i>
+                    <span>+91-98898 66301</span>
+                </a>
+                <a href="mailto:info@drctechacademy.com" class="inline-flex items-center gap-1.5 hover:text-cyanbrand-500 transition-colors">
+                    <i class="fa-solid fa-envelope text-cyanbrand-500"></i>
+                    <span>info@drctechacademy.com</span>
+                </a>
+            </div>
+            <div class="flex items-center gap-3">
+                <a href="https://www.youtube.com/@DRCTechAcademy" target="_blank" rel="noopener noreferrer" 
+                   class="inline-flex items-center gap-2 bg-red-600 hover:bg-red-700 text-white px-3 py-1 rounded-full text-xs font-semibold transition-all shadow-sm">
+                    <i class="fa-brands fa-youtube text-sm"></i>
+                    <span>YouTube: @DRCTechAcademy</span>
+                </a>
+            </div>
+        </div>
+    </div>
+
+    <!-- 2. STICKY ENHANCED NAVIGATION MENU WITH DROPDOWNS -->
+    <header id="navbar" class="sticky top-0 z-40 bg-white/95 backdrop-blur-md border-b border-slate-200 transition-shadow duration-300">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex items-center justify-between h-20">
+                <!-- Brand Logo with Official Split Hexagonal SVG Emblem -->
+                <a href="#home" class="flex items-center gap-3 group shrink-0">
+                    <div class="w-12 h-12 rounded-xl bg-navy-900 flex items-center justify-center shadow-md group-hover:bg-navy-950 transition-colors p-1.5 border border-navy-700">
+                        <svg class="w-full h-full" viewBox="0 0 100 100" fill="none" xmlns="http://www.w3.org/2000/svg" aria-label="DRC Tech Academy Official Logo">
+                            <defs>
+                                <linearGradient id="drcBlueGrad" x1="10" y1="10" x2="48" y2="92" gradientUnits="userSpaceOnUse">
+                                    <stop offset="0%" stop-color="#00B4D8"/>
+                                    <stop offset="100%" stop-color="#1D5FD1"/>
+                                </linearGradient>
+                                <linearGradient id="drcOrangeGrad" x1="52" y1="8" x2="90" y2="92" gradientUnits="userSpaceOnUse">
+                                    <stop offset="0%" stop-color="#F59E0B"/>
+                                    <stop offset="100%" stop-color="#EA580C"/>
+                                </linearGradient>
+                            </defs>
+                            <!-- Left Outer Hexagonal Bracket -->
+                            <path d="M47 6L12 26V74L47 94V83L22 68.5V31.5L47 17V6Z" fill="url(#drcBlueGrad)"/>
+                            <!-- Left Inner Geometric 'E'/'C' -->
+                            <path d="M47 24L29 34.5V65.5L47 76V66L38 60.5V54H47V46H38V39.5L47 34V24Z" fill="url(#drcBlueGrad)"/>
+                            <!-- Right Outer Hexagonal Bracket -->
+                            <path d="M53 6L88 26V74L53 94V83L78 68.5V31.5L53 17V6Z" fill="url(#drcOrangeGrad)"/>
+                            <!-- Top Right Inner Blue Accent Wedge -->
+                            <path d="M53 24L67 32L53 40V24Z" fill="url(#drcBlueGrad)"/>
+                            <!-- Right Inner Geometric 'G'/'D' -->
+                            <path d="M71 36.5L53 47V56L62 51V60.5L53 66V76L71 65.5V36.5Z" fill="url(#drcOrangeGrad)"/>
+                        </svg>
+                    </div>
+                    <div class="flex flex-col">
+                        <span class="font-heading font-extrabold text-navy-900 text-sm sm:text-base tracking-tight leading-tight">
+                            DRC TECH ACADEMY
+                        </span>
+                        <span class="text-[10px] sm:text-[11px] font-semibold text-royal-600 tracking-wide">
+                            DR Cognitive Tech Academy Pvt. Ltd.
+                        </span>
+                    </div>
+                </a>
+
+                <!-- Desktop Navigation Links with Dropdowns -->
+                <nav class="hidden xl:flex items-center gap-5" aria-label="Primary Navigation">
+                    <a href="#home" class="text-sm font-semibold text-slate-700 hover:text-royal-600 transition-colors py-2">Home</a>
+
+                    <!-- Programs Dropdown -->
+                    <div class="relative nav-dropdown-group">
+                        <button type="button" class="inline-flex items-center gap-1.5 text-sm font-semibold text-slate-700 hover:text-royal-600 transition-colors py-2">
+                            <span>Programs</span>
+                            <i class="fa-solid fa-chevron-down text-[10px] text-slate-400"></i>
+                        </button>
+                        <div class="nav-dropdown-menu absolute left-0 top-full pt-2 w-64 z-50">
+                            <div class="bg-white rounded-2xl shadow-xl border border-slate-200 p-2 space-y-1">
+                                <a href="#workshops" class="flex items-center gap-3 px-3.5 py-2.5 rounded-xl hover:bg-slate-50 text-sm font-medium text-navy-900">
+                                    <i class="fa-solid fa-chalkboard-user text-royal-600 w-4"></i>
+                                    <span>1-Day Workshops</span>
+                                </a>
+                                <a href="#stem-projects" class="flex items-center gap-3 px-3.5 py-2.5 rounded-xl hover:bg-slate-50 text-sm font-medium text-navy-900">
+                                    <i class="fa-solid fa-robot text-cyanbrand-600 w-4"></i>
+                                    <span>STEM Projects (Class 5–12)</span>
+                                </a>
+                                <a href="#drone-kits" class="flex items-center gap-3 px-3.5 py-2.5 rounded-xl hover:bg-slate-50 text-sm font-medium text-navy-900">
+                                    <i class="fa-solid fa-helicopter text-amberbrand-600 w-4"></i>
+                                    <span>Drone Kits &amp; Pricing</span>
+                                </a>
+                                <a href="#domains" class="flex items-center gap-3 px-3.5 py-2.5 rounded-xl hover:bg-slate-50 text-sm font-medium text-navy-900">
+                                    <i class="fa-solid fa-microchip text-navy-700 w-4"></i>
+                                    <span>5 Core Domains</span>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- About Dropdown -->
+                    <div class="relative nav-dropdown-group">
+                        <button type="button" class="inline-flex items-center gap-1.5 text-sm font-semibold text-slate-700 hover:text-royal-600 transition-colors py-2">
+                            <span>About</span>
+                            <i class="fa-solid fa-chevron-down text-[10px] text-slate-400"></i>
+                        </button>
+                        <div class="nav-dropdown-menu absolute left-0 top-full pt-2 w-60 z-50">
+                            <div class="bg-white rounded-2xl shadow-xl border border-slate-200 p-2 space-y-1">
+                                <a href="#methodology" class="flex items-center gap-3 px-3.5 py-2.5 rounded-xl hover:bg-slate-50 text-sm font-medium text-navy-900">
+                                    <i class="fa-solid fa-chart-pie text-royal-600 w-4"></i>
+                                    <span>70/30 Methodology</span>
+                                </a>
+                                <a href="#leadership" class="flex items-center gap-3 px-3.5 py-2.5 rounded-xl hover:bg-slate-50 text-sm font-medium text-navy-900">
+                                    <i class="fa-solid fa-users-gear text-cyanbrand-600 w-4"></i>
+                                    <span>Leadership Team</span>
+                                </a>
+                                <a href="#drone-safety" class="flex items-center gap-3 px-3.5 py-2.5 rounded-xl hover:bg-slate-50 text-sm font-medium text-navy-900">
+                                    <i class="fa-solid fa-shield-halved text-amberbrand-600 w-4"></i>
+                                    <span>Safety Guidelines</span>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <a href="#stem-projects" class="text-sm font-semibold text-slate-700 hover:text-royal-600 transition-colors py-2">STEM Projects</a>
+                    <a href="#drone-kits" class="text-sm font-semibold text-slate-700 hover:text-royal-600 transition-colors py-2">Drone Kits</a>
+
+                    <!-- Media & FAQ Dropdown -->
+                    <div class="relative nav-dropdown-group">
+                        <button type="button" class="inline-flex items-center gap-1.5 text-sm font-semibold text-slate-700 hover:text-royal-600 transition-colors py-2">
+                            <span>Media &amp; FAQ</span>
+                            <i class="fa-solid fa-chevron-down text-[10px] text-slate-400"></i>
+                        </button>
+                        <div class="nav-dropdown-menu absolute right-0 top-full pt-2 w-56 z-50">
+                            <div class="bg-white rounded-2xl shadow-xl border border-slate-200 p-2 space-y-1">
+                                <a href="#media" class="flex items-center gap-3 px-3.5 py-2.5 rounded-xl hover:bg-slate-50 text-sm font-medium text-navy-900">
+                                    <i class="fa-brands fa-youtube text-red-600 w-4"></i>
+                                    <span>YouTube Channel</span>
+                                </a>
+                                <a href="#gallery" class="flex items-center gap-3 px-3.5 py-2.5 rounded-xl hover:bg-slate-50 text-sm font-medium text-navy-900">
+                                    <i class="fa-solid fa-images text-royal-600 w-4"></i>
+                                    <span>Workshop Gallery</span>
+                                </a>
+                                <a href="#faq" class="flex items-center gap-3 px-3.5 py-2.5 rounded-xl hover:bg-slate-50 text-sm font-medium text-navy-900">
+                                    <i class="fa-solid fa-circle-question text-amberbrand-600 w-4"></i>
+                                    <span>Institutional FAQ</span>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                </nav>
+
+                <!-- Primary CTA & Mobile Menu Button -->
+                <div class="flex items-center gap-3">
+                    <a href="#proposal" class="hidden sm:inline-flex items-center gap-2 bg-gradient-to-r from-royal-600 to-cyanbrand-500 hover:from-royal-700 hover:to-cyanbrand-600 text-white text-sm font-semibold px-5 py-2.5 rounded-xl shadow-sm transition-all duration-200">
+                        <i class="fa-solid fa-file-signature text-amberbrand-400"></i>
+                        <span>Request Proposal</span>
+                    </a>
+                    <button id="mobileMenuBtn" type="button" aria-label="Toggle Navigation Menu" aria-expanded="false"
+                            class="xl:hidden inline-flex items-center justify-center p-2.5 rounded-xl text-navy-900 bg-slate-100 hover:bg-slate-200 transition-colors">
+                        <i id="menuIcon" class="fa-solid fa-bars text-xl"></i>
+                    </button>
+                </div>
+            </div>
+        </div>
+
+        <!-- Organized Mobile Slide-Down Drawer -->
+        <div id="mobileMenu" class="hidden xl:hidden bg-white border-t border-slate-200 shadow-xl max-h-[80vh] overflow-y-auto">
+            <div class="px-4 pt-4 pb-6 space-y-4">
+                <a href="#home" class="mobile-nav-link block px-4 py-2.5 rounded-xl text-base font-bold text-navy-900 bg-slate-50">Home</a>
+                
+                <div>
+                    <div class="px-4 text-xs font-bold text-slate-400 uppercase tracking-wider mb-1.5">Programs</div>
+                    <div class="space-y-1">
+                        <a href="#workshops" class="mobile-nav-link block px-4 py-2 rounded-xl text-sm font-medium text-slate-700 hover:bg-slate-50 hover:text-royal-600">1-Day Workshops (School &amp; College)</a>
+                        <a href="#stem-projects" class="mobile-nav-link block px-4 py-2 rounded-xl text-sm font-medium text-slate-700 hover:bg-slate-50 hover:text-royal-600">STEM Projects (Class 5–12)</a>
+                        <a href="#drone-kits" class="mobile-nav-link block px-4 py-2 rounded-xl text-sm font-medium text-slate-700 hover:bg-slate-50 hover:text-royal-600">Drone Kits &amp; Component Pricing</a>
+                        <a href="#domains" class="mobile-nav-link block px-4 py-2 rounded-xl text-sm font-medium text-slate-700 hover:bg-slate-50 hover:text-royal-600">5 Core Technology Domains</a>
+                    </div>
+                </div>
+
+                <div>
+                    <div class="px-4 text-xs font-bold text-slate-400 uppercase tracking-wider mb-1.5">About &amp; Safety</div>
+                    <div class="space-y-1">
+                        <a href="#methodology" class="mobile-nav-link block px-4 py-2 rounded-xl text-sm font-medium text-slate-700 hover:bg-slate-50 hover:text-royal-600">70/30 Learning by Doing Methodology</a>
+                        <a href="#leadership" class="mobile-nav-link block px-4 py-2 rounded-xl text-sm font-medium text-slate-700 hover:bg-slate-50 hover:text-royal-600">Leadership &amp; Core Team</a>
+                        <a href="#drone-safety" class="mobile-nav-link block px-4 py-2 rounded-xl text-sm font-medium text-slate-700 hover:bg-slate-50 hover:text-royal-600">Drone Safety Guidelines</a>
+                    </div>
+                </div>
+
+                <div>
+                    <div class="px-4 text-xs font-bold text-slate-400 uppercase tracking-wider mb-1.5">Media &amp; FAQ</div>
+                    <div class="space-y-1">
+                        <a href="#media" class="mobile-nav-link block px-4 py-2 rounded-xl text-sm font-medium text-slate-700 hover:bg-slate-50 hover:text-royal-600">Official YouTube Channel</a>
+                        <a href="#gallery" class="mobile-nav-link block px-4 py-2 rounded-xl text-sm font-medium text-slate-700 hover:bg-slate-50 hover:text-royal-600">Workshop Gallery</a>
+                        <a href="#faq" class="mobile-nav-link block px-4 py-2 rounded-xl text-sm font-medium text-slate-700 hover:bg-slate-50 hover:text-royal-600">Institutional FAQ</a>
+                    </div>
+                </div>
+
+                <div class="pt-2">
+                    <a href="#proposal" class="mobile-nav-link w-full inline-flex items-center justify-center gap-2 bg-gradient-to-r from-royal-600 to-cyanbrand-500 text-white text-sm font-bold px-5 py-3 rounded-xl shadow-sm">
+                        <i class="fa-solid fa-file-signature text-amberbrand-400"></i>
+                        <span>Request Proposal / Kit Quote</span>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <main>
+        <!-- 1. HERO SECTION (#home) -->
+        <section id="home" class="relative bg-gradient-to-br from-navy-950 via-navy-900 to-navy-800 text-white overflow-hidden pt-12 pb-20 lg:pt-20 lg:pb-24">
+            <div class="absolute inset-0 opacity-10 pointer-events-none" style="background-image: radial-gradient(#00B4D8 1px, transparent 1px); background-size: 32px 32px;"></div>
+            
+            <div class="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+                <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
+                    <!-- Left Content Column -->
+                    <div class="lg:col-span-7 space-y-6">
+                        <div class="inline-flex items-center gap-2 bg-navy-800/90 border border-cyanbrand-500/30 px-4 py-2 rounded-full text-xs sm:text-sm font-semibold text-cyanbrand-400 shadow-sm">
+                            <i class="fa-solid fa-award text-amberbrand-400"></i>
+                            <span>NEP 2020 &amp; Industry 4.0 Aligned STEM Training</span>
+                        </div>
+                        
+                        <h1 class="text-3xl sm:text-4xl lg:text-5xl xl:text-[3.35rem] font-extrabold tracking-tight leading-[1.15] text-white">
+                            Empowering Young Minds through <span class="text-transparent bg-clip-text bg-gradient-to-r from-cyanbrand-400 via-sky-300 to-amberbrand-400">STEM &amp; Innovation</span>
+                        </h1>
+                        
+                        <p class="text-base sm:text-lg text-slate-300 leading-relaxed max-w-2xl">
+                            Hands-on 1-Day Workshops, Class 5–12 DIY Robotics &amp; STEM Project Kits, and School/College Drone Training Kits in <strong class="text-white">Robotics, IoT, Embedded Systems, Drone Technology, and Applied AI</strong> across Uttar Pradesh.
+                        </p>
+                        
+                        <!-- Dual CTAs -->
+                        <div class="flex flex-col sm:flex-row items-stretch sm:items-center gap-4 pt-2">
+                            <a href="#proposal" class="inline-flex items-center justify-center gap-2.5 bg-gradient-to-r from-royal-600 to-cyanbrand-500 hover:from-royal-700 hover:to-cyanbrand-600 text-white font-semibold px-7 py-3.5 rounded-xl shadow-lg shadow-royal-600/25 transition-all">
+                                <i class="fa-solid fa-file-signature text-amberbrand-400"></i>
+                                <span>Request Workshop Proposal</span>
+                            </a>
+                            <a href="https://www.youtube.com/@DRCTechAcademy" target="_blank" rel="noopener noreferrer" class="inline-flex items-center justify-center gap-2.5 bg-white/10 hover:bg-white/20 border border-red-400/50 text-white font-semibold px-7 py-3.5 rounded-xl backdrop-blur-sm transition-all">
+                                <i class="fa-brands fa-youtube text-red-500 text-lg"></i>
+                                <span>Watch on @DRCTechAcademy</span>
+                            </a>
+                        </div>
+
+                        <!-- Key Stats Strip -->
+                        <div class="grid grid-cols-2 sm:grid-cols-4 gap-3 pt-6 border-t border-white/10">
+                            <div class="bg-navy-800/70 border border-white/10 rounded-xl p-3.5">
+                                <div class="text-cyanbrand-400 font-heading font-bold text-lg sm:text-xl">70%</div>
+                                <div class="text-xs text-slate-300 mt-0.5">Hands-On Practical</div>
+                            </div>
+                            <div class="bg-navy-800/70 border border-white/10 rounded-xl p-3.5">
+                                <div class="text-amberbrand-400 font-heading font-bold text-lg sm:text-xl">10+ Kits</div>
+                                <div class="text-xs text-slate-300 mt-0.5">DIY STEM (Class 5–12)</div>
+                            </div>
+                            <div class="bg-navy-800/70 border border-white/10 rounded-xl p-3.5">
+                                <div class="text-cyanbrand-400 font-heading font-bold text-lg sm:text-xl">3 Tiers</div>
+                                <div class="text-xs text-slate-300 mt-0.5">Drone Training Kits</div>
+                            </div>
+                            <div class="bg-navy-800/70 border border-white/10 rounded-xl p-3.5">
+                                <div class="text-amberbrand-400 font-heading font-bold text-lg sm:text-xl">Certified</div>
+                                <div class="text-xs text-slate-300 mt-0.5">Official Certification</div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Right Featured Image -->
+                    <div class="lg:col-span-5 relative">
+                        <div class="relative rounded-2xl overflow-hidden border border-white/15 shadow-2xl bg-navy-800">
+                            <img src="https://images.unsplash.com/photo-1581092160607-ee22621dd758?auto=format&fit=crop&w=900&q=80" 
+                                 alt="Hands-on Robotics and Embedded Electronics STEM Lab"
+                                 onerror="this.onerror=null;this.src='https://placehold.co/900x650/0B1F3A/FFFFFF?text=Hands-On+Robotics+%26+IoT+Lab';"
+                                 class="w-full h-[360px] sm:h-[430px] object-cover">
+                            <div class="absolute inset-0 bg-gradient-to-t from-navy-950/90 via-navy-900/20 to-transparent"></div>
+                            <div class="absolute bottom-4 left-4 right-4 bg-navy-900/90 backdrop-blur-md border border-white/15 rounded-xl p-4 flex items-center justify-between gap-3">
+                                <div>
+                                    <div class="text-xs font-semibold text-amberbrand-400 uppercase tracking-wider">Experiential STEM Model</div>
+                                    <div class="text-sm font-bold text-white mt-0.5">Workshops, STEM Projects &amp; Drone Kits</div>
+                                </div>
+                                <div class="w-10 h-10 rounded-lg bg-cyanbrand-500/20 border border-cyanbrand-500/40 flex items-center justify-center text-cyanbrand-400 shrink-0">
+                                    <i class="fa-solid fa-microchip text-lg"></i>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 2. ABOUT & 70/30 "LEARNING BY DOING" METHODOLOGY (#methodology) -->
+        <section id="methodology" class="py-20 bg-white">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+                <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
+                    <div class="lg:col-span-6 space-y-5 reveal">
+                        <div class="inline-flex items-center gap-2 text-royal-600 font-semibold text-sm uppercase tracking-wider">
+                            <span class="w-8 h-0.5 bg-royal-600"></span>
+                            <span>Our Pedagogy</span>
+                        </div>
+                        <h2 class="text-3xl sm:text-4xl font-extrabold text-navy-900 leading-tight">
+                            The 70/30 "Learning by Doing" Methodology
+                        </h2>
+                        <p class="text-slate-600 leading-relaxed text-base">
+                            <strong>DR Cognitive Tech Academy Private Limited</strong> (CIN: U43299UP2024PTC208177) bridges the gap between textbook theory and real-world engineering. Aligned with <strong>NEP 2020</strong> and <strong>Industry 4.0</strong>, every workshop and kit is engineered so students spend the majority of their time wiring, coding, and testing working hardware prototypes.
+                        </p>
+
+                        <!-- Visual 70/30 Progress Breakdown -->
+                        <div class="bg-slate-50 border border-slate-200 rounded-2xl p-6 space-y-4">
+                            <div>
+                                <div class="flex justify-between text-sm font-bold text-navy-900 mb-1.5">
+                                    <span class="flex items-center gap-2"><i class="fa-solid fa-screwdriver-wrench text-royal-600"></i> Practical Hardware Activity</span>
+                                    <span class="text-royal-600">70%</span>
+                                </div>
+                                <div class="w-full h-3.5 bg-slate-200 rounded-full overflow-hidden">
+                                    <div class="h-full bg-gradient-to-r from-royal-600 to-cyanbrand-500 rounded-full" style="width: 70%;"></div>
+                                </div>
+                                <p class="text-xs text-slate-500 mt-1.5">Circuit assembly, sensor interfacing, microcontroller coding, live prototype debugging &amp; testing.</p>
+                            </div>
+                            <div class="pt-2">
+                                <div class="flex justify-between text-sm font-bold text-navy-900 mb-1.5">
+                                    <span class="flex items-center gap-2"><i class="fa-solid fa-book-open text-amberbrand-600"></i> Core Concepts &amp; Architecture</span>
+                                    <span class="text-amberbrand-600">30%</span>
+                                </div>
+                                <div class="w-full h-3.5 bg-slate-200 rounded-full overflow-hidden">
+                                    <div class="h-full bg-gradient-to-r from-amberbrand-500 to-amberbrand-600 rounded-full" style="width: 30%;"></div>
+                                </div>
+                                <p class="text-xs text-slate-500 mt-1.5">Foundational electronics, algorithmic logic, safety protocols, and Industry 4.0 applications.</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- 4 Institutional Assurance Cards -->
+                    <div class="lg:col-span-6 grid grid-cols-1 sm:grid-cols-2 gap-5 reveal">
+                        <div class="bg-slate-50 p-6 rounded-2xl border border-slate-200 hover:border-royal-600/40 transition-colors">
+                            <div class="w-12 h-12 rounded-xl bg-emerald-100 text-emerald-700 flex items-center justify-center mb-4">
+                                <i class="fa-solid fa-shield-halved text-xl"></i>
+                            </div>
+                            <h3 class="font-bold text-navy-900 text-base mb-1.5">Safety-First Hardware</h3>
+                            <p class="text-sm text-slate-600">Zero-soldering, low-voltage electronics for school tracks and strict Li-Po/propeller protocols for drone training.</p>
+                        </div>
+                        <div class="bg-slate-50 p-6 rounded-2xl border border-slate-200 hover:border-royal-600/40 transition-colors">
+                            <div class="w-12 h-12 rounded-xl bg-sky-100 text-royal-600 flex items-center justify-center mb-4">
+                                <i class="fa-solid fa-toolbox text-xl"></i>
+                            </div>
+                            <h3 class="font-bold text-navy-900 text-base mb-1.5">Practice &amp; DIY Kits</h3>
+                            <p class="text-sm text-slate-600">Age-appropriate robotics, sensor, and drone kits provided during sessions with optional take-away DIY kits.</p>
+                        </div>
+                        <div class="bg-slate-50 p-6 rounded-2xl border border-slate-200 hover:border-royal-600/40 transition-colors">
+                            <div class="w-12 h-12 rounded-xl bg-amber-100 text-amberbrand-600 flex items-center justify-center mb-4">
+                                <i class="fa-solid fa-certificate text-xl"></i>
+                            </div>
+                            <h3 class="font-bold text-navy-900 text-base mb-1.5">Official Certification</h3>
+                            <p class="text-sm text-slate-600">Verified Certificate of Participation issued by DR Cognitive Tech Academy Private Limited.</p>
+                        </div>
+                        <div class="bg-slate-50 p-6 rounded-2xl border border-slate-200 hover:border-royal-600/40 transition-colors">
+                            <div class="w-12 h-12 rounded-xl bg-indigo-100 text-indigo-700 flex items-center justify-center mb-4">
+                                <i class="fa-solid fa-trophy text-xl"></i>
+                            </div>
+                            <h3 class="font-bold text-navy-900 text-base mb-1.5">ATL &amp; Exhibition Ready</h3>
+                            <p class="text-sm text-slate-600">Dedicated mentoring for Atal Tinkering Labs (ATL), school science fairs, and academic minor/major projects.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 5 CORE DOMAINS (#domains) -->
+        <section id="domains" class="py-20 bg-slate-50 border-y border-slate-200">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+                <div class="text-center max-w-3xl mx-auto mb-14 reveal">
+                    <span class="text-royal-600 font-semibold text-sm uppercase tracking-wider">5 Core Technology Pillars</span>
+                    <h2 class="text-3xl sm:text-4xl font-extrabold text-navy-900 mt-2">Future-Ready Technical Domains</h2>
+                    <p class="text-slate-600 mt-3 text-base">Structured progression across five foundational Industry 4.0 disciplines.</p>
+                </div>
+
+                <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+                    <!-- Robotics -->
+                    <article class="bg-white rounded-2xl overflow-hidden shadow-card border border-slate-100 hover:shadow-soft hover:-translate-y-1 transition-all duration-300 flex flex-col reveal">
+                        <div class="relative h-44 overflow-hidden bg-navy-900">
+                            <img src="https://images.unsplash.com/photo-1561557944-6e7860d1a7eb?auto=format&fit=crop&w=700&q=80" alt="Robotics"
+                                 onerror="this.onerror=null;this.src='https://placehold.co/700x420/0B1F3A/00B4D8?text=Robotics';" class="w-full h-full object-cover">
+                            <span class="absolute top-3 left-3 bg-navy-900/85 text-white text-xs font-bold px-3 py-1 rounded-full">Pillar 01</span>
+                        </div>
+                        <div class="p-6 flex-1">
+                            <h3 class="text-lg font-bold text-navy-900 flex items-center gap-2 mb-2"><i class="fa-solid fa-robot text-royal-600"></i> Robotics</h3>
+                            <p class="text-sm text-slate-600 leading-relaxed">Autonomous and motor-driven DIY bots, motor driver interfacing, obstacle avoidance, robotic arms, and line-following navigation.</p>
+                        </div>
+                    </article>
+
+                    <!-- IoT -->
+                    <article class="bg-white rounded-2xl overflow-hidden shadow-card border border-slate-100 hover:shadow-soft hover:-translate-y-1 transition-all duration-300 flex flex-col reveal">
+                        <div class="relative h-44 overflow-hidden bg-navy-900">
+                            <img src="https://images.unsplash.com/photo-1558346490-a72e53ae2d4f?auto=format&fit=crop&w=700&q=80" alt="Internet of Things"
+                                 onerror="this.onerror=null;this.src='https://placehold.co/700x420/0B1F3A/00B4D8?text=Internet+of+Things';" class="w-full h-full object-cover">
+                            <span class="absolute top-3 left-3 bg-navy-900/85 text-white text-xs font-bold px-3 py-1 rounded-full">Pillar 02</span>
+                        </div>
+                        <div class="p-6 flex-1">
+                            <h3 class="text-lg font-bold text-navy-900 flex items-center gap-2 mb-2"><i class="fa-solid fa-wifi text-cyanbrand-600"></i> Internet of Things (IoT)</h3>
+                            <p class="text-sm text-slate-600 leading-relaxed">Wi-Fi hardware connectivity, live cloud sensor telemetry, mobile/web dashboards, and smart home &amp; agriculture automation.</p>
+                        </div>
+                    </article>
+
+                    <!-- Embedded Systems -->
+                    <article class="bg-white rounded-2xl overflow-hidden shadow-card border border-slate-100 hover:shadow-soft hover:-translate-y-1 transition-all duration-300 flex flex-col reveal">
+                        <div class="relative h-44 overflow-hidden bg-navy-900">
+                            <img src="https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=700&q=80" alt="Embedded Systems"
+                                 onerror="this.onerror=null;this.src='https://placehold.co/700x420/0B1F3A/00B4D8?text=Embedded+Systems';" class="w-full h-full object-cover">
+                            <span class="absolute top-3 left-3 bg-navy-900/85 text-white text-xs font-bold px-3 py-1 rounded-full">Pillar 03</span>
+                        </div>
+                        <div class="p-6 flex-1">
+                            <h3 class="text-lg font-bold text-navy-900 flex items-center gap-2 mb-2"><i class="fa-solid fa-microchip text-royal-600"></i> Embedded Systems</h3>
+                            <p class="text-sm text-slate-600 leading-relaxed">Arduino UNO/Nano and ESP32 microcontroller architecture, safe electronics, pin configurations, and sensor-actuator programming.</p>
+                        </div>
+                    </article>
+
+                    <!-- Drone Technology -->
+                    <article class="bg-white rounded-2xl overflow-hidden shadow-card border border-slate-100 hover:shadow-soft hover:-translate-y-1 transition-all duration-300 flex flex-col reveal">
+                        <div class="relative h-44 overflow-hidden bg-navy-900">
+                            <img src="https://images.unsplash.com/photo-1508614589041-895b88991e3e?auto=format&fit=crop&w=700&q=80" alt="Drone Technology"
+                                 onerror="this.onerror=null;this.src='https://placehold.co/700x420/0B1F3A/00B4D8?text=Drone+Technology';" class="w-full h-full object-cover">
+                            <span class="absolute top-3 left-3 bg-navy-900/85 text-white text-xs font-bold px-3 py-1 rounded-full">Pillar 04</span>
+                        </div>
+                        <div class="p-6 flex-1">
+                            <h3 class="text-lg font-bold text-navy-900 flex items-center gap-2 mb-2"><i class="fa-solid fa-helicopter text-amberbrand-600"></i> Drone Technology</h3>
+                            <p class="text-sm text-slate-600 leading-relaxed">Quadcopter assembly, brushless propulsion, ESCs, flight controllers, GPS/telemetry navigation, and FPV demonstrations.</p>
+                        </div>
+                    </article>
+
+                    <!-- Applied AI -->
+                    <article class="bg-white rounded-2xl overflow-hidden shadow-card border border-slate-100 hover:shadow-soft hover:-translate-y-1 transition-all duration-300 md:col-span-2 reveal">
+                        <div class="grid grid-cols-1 sm:grid-cols-12 h-full">
+                            <div class="sm:col-span-5 relative min-h-[180px] bg-navy-900">
+                                <img src="https://images.unsplash.com/photo-1677442136019-21780ecad995?auto=format&fit=crop&w=700&q=80" alt="Applied AI"
+                                     onerror="this.onerror=null;this.src='https://placehold.co/700x420/0B1F3A/00B4D8?text=Applied+AI';" class="w-full h-full object-cover">
+                                <span class="absolute top-3 left-3 bg-navy-900/85 text-white text-xs font-bold px-3 py-1 rounded-full">Pillar 05</span>
+                            </div>
+                            <div class="sm:col-span-7 p-6 flex flex-col justify-center">
+                                <h3 class="text-lg font-bold text-navy-900 flex items-center gap-2 mb-2"><i class="fa-solid fa-brain text-royal-600"></i> Applied AI</h3>
+                                <p class="text-sm text-slate-600 leading-relaxed mb-4">Connecting intelligent algorithms with physical hardware—introducing students to smart automation, edge intelligence, and real-world problem solving for Industry 4.0 careers.</p>
+                                <div class="flex flex-wrap gap-2">
+                                    <span class="text-xs font-semibold bg-slate-100 text-navy-900 px-3 py-1 rounded-full">Smart Automation</span>
+                                    <span class="text-xs font-semibold bg-slate-100 text-navy-900 px-3 py-1 rounded-full">Autonomous Logic</span>
+                                    <span class="text-xs font-semibold bg-slate-100 text-navy-900 px-3 py-1 rounded-full">Edge AI</span>
+                                </div>
+                            </div>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- 3. FLAGSHIP 1-DAY HANDS-ON WORKSHOPS (#workshops) -->
+        <section id="workshops" class="py-20 bg-white">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+                <div class="text-center max-w-3xl mx-auto mb-10 reveal">
+                    <span class="text-royal-600 font-semibold text-sm uppercase tracking-wider">Flagship 1-Day Programs</span>
+                    <h2 class="text-3xl sm:text-4xl font-extrabold text-navy-900 mt-2">Structured Hands-On Workshop Curricula</h2>
+                    <p class="text-slate-600 mt-3 text-base">Switch between our School (Classes 6–12) and College/University (UG &amp; PG) workshop tracks.</p>
+                </div>
+
+                <!-- Interactive Tab Switcher -->
+                <div class="flex justify-center mb-10 reveal">
+                    <div class="inline-flex flex-col sm:flex-row bg-slate-100 p-1.5 rounded-2xl border border-slate-200 gap-1.5 w-full sm:w-auto">
+                        <button id="tabSchoolBtn" type="button" onclick="switchWorkshopTab('school')"
+                                class="px-6 py-3 rounded-xl text-sm font-bold transition-all bg-navy-900 text-white shadow-sm flex items-center justify-center gap-2">
+                            <i class="fa-solid fa-school"></i>
+                            <span>School Workshops (Classes 6–12)</span>
+                        </button>
+                        <button id="tabCollegeBtn" type="button" onclick="switchWorkshopTab('college')"
+                                class="px-6 py-3 rounded-xl text-sm font-bold transition-all text-slate-600 hover:text-navy-900 flex items-center justify-center gap-2">
+                            <i class="fa-solid fa-building-columns"></i>
+                            <span>College &amp; University Workshops (UG &amp; PG)</span>
+                        </button>
+                    </div>
+                </div>
+
+                <!-- TAB 1: SCHOOL WORKSHOPS -->
+                <div id="tabSchoolContent" class="bg-slate-50 border border-slate-200 rounded-2xl p-6 sm:p-8 space-y-6">
+                    <div class="flex flex-col md:flex-row md:items-center justify-between gap-4 pb-6 border-b border-slate-200">
+                        <div>
+                            <span class="inline-block bg-amber-100 text-amberbrand-700 text-xs font-bold px-3 py-1 rounded-full mb-2">NEP 2020 Experiential STEM Track</span>
+                            <h3 class="text-2xl font-extrabold text-navy-900">1-Day Hands-On Robotics &amp; IoT Workshop for Schools</h3>
+                            <p class="text-sm text-slate-600 mt-1">Tailored for Government, Government-Aided, Composite, and Recognized Schools / Inter Colleges.</p>
+                        </div>
+                        <button type="button" onclick="inquireItem('1-Day School Workshop', '1-Day Hands-On Robotics & IoT Workshop (Classes 6–12)')"
+                                class="inline-flex items-center justify-center gap-2 bg-royal-600 hover:bg-royal-700 text-white text-sm font-semibold px-5 py-2.5 rounded-xl transition-colors shrink-0">
+                            <span>Request School Proposal</span>
+                            <i class="fa-solid fa-arrow-right"></i>
+                        </button>
+                    </div>
+
+                    <div class="grid grid-cols-1 lg:grid-cols-2 gap-6">
+                        <div class="bg-white rounded-xl p-6 border border-slate-200 shadow-sm">
+                            <span class="bg-sky-100 text-royal-700 text-xs font-bold px-3 py-1 rounded-lg">Classes 6 to 8</span>
+                            <h4 class="text-lg font-bold text-navy-900 mt-3 mb-2">Junior Track: Foundation &amp; Fun STEM</h4>
+                            <ul class="space-y-2 text-sm text-slate-600">
+                                <li class="flex items-start gap-2.5"><i class="fa-solid fa-circle-check text-cyanbrand-600 mt-1"></i><span>Safe, zero-soldering low-voltage electronics &amp; plug-and-play sensors.</span></li>
+                                <li class="flex items-start gap-2.5"><i class="fa-solid fa-circle-check text-cyanbrand-600 mt-1"></i><span>Beginner block-based visual coding (Scratch / mBlock).</span></li>
+                                <li class="flex items-start gap-2.5"><i class="fa-solid fa-circle-check text-cyanbrand-600 mt-1"></i><span>Assembly of simple motor-driven DIY bots to spark curiosity.</span></li>
+                            </ul>
+                        </div>
+                        <div class="bg-white rounded-xl p-6 border border-slate-200 shadow-sm">
+                            <span class="bg-navy-900 text-white text-xs font-bold px-3 py-1 rounded-lg">Classes 9 to 12</span>
+                            <h4 class="text-lg font-bold text-navy-900 mt-3 mb-2">Senior Track: Applied Robotics &amp; IoT</h4>
+                            <ul class="space-y-2 text-sm text-slate-600">
+                                <li class="flex items-start gap-2.5"><i class="fa-solid fa-circle-check text-amberbrand-600 mt-1"></i><span>Hands-on Arduino / ESP32 microcontroller programming.</span></li>
+                                <li class="flex items-start gap-2.5"><i class="fa-solid fa-circle-check text-amberbrand-600 mt-1"></i><span>Interfacing IR, Ultrasonic &amp; Temperature sensors with motor drivers.</span></li>
+                                <li class="flex items-start gap-2.5"><i class="fa-solid fa-circle-check text-amberbrand-600 mt-1"></i><span>Autonomous robots &amp; live IoT sensor monitoring for smart automation.</span></li>
+                            </ul>
+                        </div>
+                    </div>
+
+                    <div class="bg-navy-900 text-white rounded-xl p-5 flex flex-col sm:flex-row items-start sm:items-center gap-4">
+                        <div class="w-11 h-11 rounded-xl bg-amberbrand-500/20 text-amberbrand-400 flex items-center justify-center shrink-0">
+                            <i class="fa-solid fa-trophy text-lg"></i>
+                        </div>
+                        <div>
+                            <h4 class="font-bold text-base">Live Demo &amp; Science Exhibition / ATL Mentoring (Both Tracks)</h4>
+                            <p class="text-sm text-slate-300 mt-0.5">Interactive prototype testing, Q&amp;A session, and project guidance for school science fairs, Atal Tinkering Labs (ATL), and district/state innovation competitions.</p>
+                        </div>
+                    </div>
+
+                    <div class="overflow-x-auto bg-white rounded-xl border border-slate-200">
+                        <table class="w-full text-left border-collapse text-sm">
+                            <thead>
+                                <tr class="bg-navy-900 text-white text-xs uppercase tracking-wider">
+                                    <th class="py-3.5 px-5 font-semibold w-1/3">Particular</th>
+                                    <th class="py-3.5 px-5 font-semibold">School Workshop Deliverables</th>
+                                </tr>
+                            </thead>
+                            <tbody class="divide-y divide-slate-200">
+                                <tr><td class="py-3 px-5 font-semibold text-navy-900">Duration</td><td class="py-3 px-5 text-slate-600">1-Day Hands-On Workshop (5–6 Hours; scheduled within school hours)</td></tr>
+                                <tr><td class="py-3 px-5 font-semibold text-navy-900">Hardware &amp; Kits</td><td class="py-3 px-5 text-slate-600">Safe, age-appropriate robotics &amp; sensor practice kits provided during sessions (optional DIY kits)</td></tr>
+                                <tr><td class="py-3 px-5 font-semibold text-navy-900">Certification</td><td class="py-3 px-5 text-slate-600">Official Certificate of Participation from DR Cognitive Tech Academy Private Limited</td></tr>
+                                <tr><td class="py-3 px-5 font-semibold text-navy-900">School Requirements</td><td class="py-3 px-5 text-slate-600">Classroom, hall, or computer lab with power supply, whiteboard, and projector (if available)</td></tr>
+                            </tbody>
+                        </table>
+                    </div>
+                </div>
+
+                <!-- TAB 2: COLLEGE & UNIVERSITY WORKSHOPS -->
+                <div id="tabCollegeContent" class="hidden bg-slate-50 border border-slate-200 rounded-2xl p-6 sm:p-8 space-y-6">
+                    <div class="flex flex-col md:flex-row md:items-center justify-between gap-4 pb-6 border-b border-slate-200">
+                        <div>
+                            <span class="inline-block bg-sky-100 text-royal-700 text-xs font-bold px-3 py-1 rounded-full mb-2">Industry 4.0 Intensive Track</span>
+                            <h3 class="text-2xl font-extrabold text-navy-900">1-Day Intensive Robotics &amp; IoT Workshop for Colleges</h3>
+                            <p class="text-sm text-slate-600 mt-1">Designed for Graduate &amp; Postgraduate students (B.Tech, BCA, B.Sc., M.Tech, MCA, M.Sc.).</p>
+                        </div>
+                        <button type="button" onclick="inquireItem('1-Day College Workshop', '1-Day Intensive Robotics & IoT Workshop (UG & PG)')"
+                                class="inline-flex items-center justify-center gap-2 bg-royal-600 hover:bg-royal-700 text-white text-sm font-semibold px-5 py-2.5 rounded-xl transition-colors shrink-0">
+                            <span>Request Campus Proposal</span>
+                            <i class="fa-solid fa-arrow-right"></i>
+                        </button>
+                    </div>
+
+                    <div class="grid grid-cols-1 md:grid-cols-2 gap-5">
+                        <div class="bg-white rounded-xl p-5 border border-slate-200 shadow-sm">
+                            <span class="text-xs font-bold text-royal-600 uppercase">Module 01</span>
+                            <h4 class="text-base font-bold text-navy-900 mt-1 mb-1.5">Microcontrollers &amp; Embedded Architecture</h4>
+                            <p class="text-sm text-slate-600">Hands-on introduction to Arduino / ESP32 boards, pin configurations, and embedded programming fundamentals.</p>
+                        </div>
+                        <div class="bg-white rounded-xl p-5 border border-slate-200 shadow-sm">
+                            <span class="text-xs font-bold text-royal-600 uppercase">Module 02</span>
+                            <h4 class="text-base font-bold text-navy-900 mt-1 mb-1.5">Sensors, Actuators &amp; Robotics Prototyping</h4>
+                            <p class="text-sm text-slate-600">Interfacing IR, Ultrasonic, and Temperature/Humidity sensors with motor drivers to build an autonomous robot prototype.</p>
+                        </div>
+                        <div class="bg-white rounded-xl p-5 border border-slate-200 shadow-sm">
+                            <span class="text-xs font-bold text-royal-600 uppercase">Module 03</span>
+                            <h4 class="text-base font-bold text-navy-900 mt-1 mb-1.5">IoT &amp; Cloud Connectivity</h4>
+                            <p class="text-sm text-slate-600">Connecting hardware over Wi-Fi, streaming live sensor telemetry to mobile/web dashboards, and smart automation use cases.</p>
+                        </div>
+                        <div class="bg-white rounded-xl p-5 border border-slate-200 shadow-sm">
+                            <span class="text-xs font-bold text-royal-600 uppercase">Module 04</span>
+                            <h4 class="text-base font-bold text-navy-900 mt-1 mb-1.5">Live Demo, Debugging &amp; Project Guidance</h4>
+                            <p class="text-sm text-slate-600">Prototype testing, troubleshooting techniques, and guidance on academic minor/major projects and Industry 4.0 careers.</p>
+                        </div>
+                    </div>
+
+                    <div class="overflow-x-auto bg-white rounded-xl border border-slate-200">
+                        <table class="w-full text-left border-collapse text-sm">
+                            <thead>
+                                <tr class="bg-navy-900 text-white text-xs uppercase tracking-wider">
+                                    <th class="py-3.5 px-5 font-semibold w-1/3">Particular</th>
+                                    <th class="py-3.5 px-5 font-semibold">College / University Deliverables</th>
+                                </tr>
+                            </thead>
+                            <tbody class="divide-y divide-slate-200">
+                                <tr><td class="py-3 px-5 font-semibold text-navy-900">Duration</td><td class="py-3 px-5 text-slate-600">1-Day Intensive Hands-On Workshop (6 Hours; customizable as per college schedule)</td></tr>
+                                <tr><td class="py-3 px-5 font-semibold text-navy-900">Hardware &amp; Kits</td><td class="py-3 px-5 text-slate-600">Practice hardware kits provided during sessions (optional take-away DIY kits on request)</td></tr>
+                                <tr><td class="py-3 px-5 font-semibold text-navy-900">Certification</td><td class="py-3 px-5 text-slate-600">Official Certificate of Participation from DR Cognitive Tech Academy Private Limited</td></tr>
+                                <tr><td class="py-3 px-5 font-semibold text-navy-900">Campus Requirements</td><td class="py-3 px-5 text-slate-600">Seminar hall or laboratory with power supply, LCD projector, whiteboard, and Wi-Fi</td></tr>
+                            </tbody>
+                        </table>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 4. NEW SECTION: DIY ROBOTICS & STEM PROJECTS (CLASS 5 TO 12) (#stem-projects) -->
+        <section id="stem-projects" class="py-20 bg-slate-50 border-t border-slate-200">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+                <div class="text-center max-w-3xl mx-auto mb-12 reveal">
+                    <span class="text-royal-600 font-semibold text-sm uppercase tracking-wider">Hands-On Project Curriculum</span>
+                    <h2 class="text-3xl sm:text-4xl font-extrabold text-navy-900 mt-2">
+                        DIY Robotics &amp; STEM Projects (Class 5 to 12)
+                    </h2>
+                    <p class="text-slate-600 mt-3 text-base">
+                        A progressive 10-project hands-on STEM catalog engineered for school labs, Atal Tinkering Labs (ATL), and science exhibitions.
+                    </p>
+                </div>
+
+                <!-- Class-wise Progression Roadmap (4 Tier Cards) -->
+                <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-5 mb-12 reveal">
+                    <div class="bg-white rounded-2xl p-5 border-t-4 border-cyanbrand-500 shadow-card">
+                        <span class="inline-block bg-sky-100 text-royal-700 text-xs font-extrabold px-3 py-1 rounded-full mb-2">Class 5–6</span>
+                        <h3 class="font-bold text-navy-900 text-sm mb-2">Recommended Projects</h3>
+                        <p class="text-xs text-slate-600 leading-relaxed mb-3">1. Smart Traffic Light; 2. Automatic Rain Alarm; 3. Automatic Street Light</p>
+                        <div class="pt-3 border-t border-slate-100 text-xs">
+                            <span class="font-bold text-navy-900">Learning Focus:</span>
+                            <span class="text-slate-600"> LEDs, switches, sensors, buzzer, basic Arduino.</span>
+                        </div>
+                    </div>
+                    <div class="bg-white rounded-2xl p-5 border-t-4 border-royal-600 shadow-card">
+                        <span class="inline-block bg-blue-100 text-royal-700 text-xs font-extrabold px-3 py-1 rounded-full mb-2">Class 7–8</span>
+                        <h3 class="font-bold text-navy-900 text-sm mb-2">Recommended Projects</h3>
+                        <p class="text-xs text-slate-600 leading-relaxed mb-3">4. Smart Automatic Dustbin; 5. Smart Plant Watering; 6. Obstacle Avoiding Robot</p>
+                        <div class="pt-3 border-t border-slate-100 text-xs">
+                            <span class="font-bold text-navy-900">Learning Focus:</span>
+                            <span class="text-slate-600"> Sensors, servo, motors, automation.</span>
+                        </div>
+                    </div>
+                    <div class="bg-white rounded-2xl p-5 border-t-4 border-amberbrand-500 shadow-card">
+                        <span class="inline-block bg-amber-100 text-amberbrand-700 text-xs font-extrabold px-3 py-1 rounded-full mb-2">Class 9–10</span>
+                        <h3 class="font-bold text-navy-900 text-sm mb-2">Recommended Projects</h3>
+                        <p class="text-xs text-slate-600 leading-relaxed mb-3">7. Bluetooth Controlled Car; 8. Fire-Fighting Robot</p>
+                        <div class="pt-3 border-t border-slate-100 text-xs">
+                            <span class="font-bold text-navy-900">Learning Focus:</span>
+                            <span class="text-slate-600"> Motor driver, wireless communication, robotics.</span>
+                        </div>
+                    </div>
+                    <div class="bg-white rounded-2xl p-5 border-t-4 border-amberbrand-600 shadow-card">
+                        <span class="inline-block bg-orange-100 text-amberbrand-700 text-xs font-extrabold px-3 py-1 rounded-full mb-2">Class 11–12</span>
+                        <h3 class="font-bold text-navy-900 text-sm mb-2">Recommended Projects</h3>
+                        <p class="text-xs text-slate-600 leading-relaxed mb-3">9. Mini Robotic Arm; 10. Mini Autonomous Smart Car</p>
+                        <div class="pt-3 border-t border-slate-100 text-xs">
+                            <span class="font-bold text-navy-900">Learning Focus:</span>
+                            <span class="text-slate-600"> Embedded programming, control, sensors, advanced robotics.</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Interactive Filter Bar + Search Input -->
+                <div class="bg-white p-4 rounded-2xl border border-slate-200 shadow-sm mb-8 flex flex-col lg:flex-row items-stretch lg:items-center justify-between gap-4 reveal">
+                    <div class="flex flex-wrap gap-2" id="projectFilterBtns">
+                        <button type="button" onclick="filterProjects('all', this)" class="proj-filter-btn px-4 py-2 rounded-xl text-xs sm:text-sm font-bold bg-navy-900 text-white transition-all">All (10)</button>
+                        <button type="button" onclick="filterProjects('5-6', this)" class="proj-filter-btn px-4 py-2 rounded-xl text-xs sm:text-sm font-semibold bg-slate-100 text-slate-700 hover:bg-slate-200 transition-all">Class 5–6</button>
+                        <button type="button" onclick="filterProjects('7-8', this)" class="proj-filter-btn px-4 py-2 rounded-xl text-xs sm:text-sm font-semibold bg-slate-100 text-slate-700 hover:bg-slate-200 transition-all">Class 7–8</button>
+                        <button type="button" onclick="filterProjects('9-10', this)" class="proj-filter-btn px-4 py-2 rounded-xl text-xs sm:text-sm font-semibold bg-slate-100 text-slate-700 hover:bg-slate-200 transition-all">Class 9–10</button>
+                        <button type="button" onclick="filterProjects('11-12', this)" class="proj-filter-btn px-4 py-2 rounded-xl text-xs sm:text-sm font-semibold bg-slate-100 text-slate-700 hover:bg-slate-200 transition-all">Class 11–12</button>
+                    </div>
+                    <div class="relative w-full lg:w-72">
+                        <i class="fa-solid fa-magnifying-glass absolute left-3.5 top-1/2 -translate-y-1/2 text-slate-400 text-sm"></i>
+                        <input type="text" id="projectSearchInput" oninput="renderProjects()" placeholder="Search project or component..."
+                               class="w-full pl-10 pr-4 py-2 rounded-xl border border-slate-300 text-sm focus:outline-none focus:ring-2 focus:ring-royal-600">
+                    </div>
+                </div>
+
+                <!-- 10 STEM Projects Catalog Grid (Populated via JS) -->
+                <div id="projectsGrid" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6"></div>
+            </div>
+        </section>
+
+        <!-- 5. NEW SECTION: DIY DRONE TRAINING KITS, COMPONENT PRICING & SAFETY (#drone-kits) -->
+        <section id="drone-kits" class="py-20 bg-white border-t border-slate-200">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+                <div class="text-center max-w-3xl mx-auto mb-12 reveal">
+                    <span class="text-amberbrand-600 font-semibold text-sm uppercase tracking-wider">Aerospace &amp; UAS Education</span>
+                    <h2 class="text-3xl sm:text-4xl font-extrabold text-navy-900 mt-2">
+                        DIY Drone Training Kits &amp; Component Pricing
+                    </h2>
+                    <p class="text-slate-600 mt-3 text-base">
+                        Scalable educational drone kits designed for School STEM labs, Engineering Colleges, and FPV / IoT workshops.
+                    </p>
+                </div>
+
+                <!-- 3 Tiered Pricing Cards -->
+                <div class="grid grid-cols-1 lg:grid-cols-3 gap-8 mb-16 reveal">
+                    <!-- Tier 1: School Basic -->
+                    <div class="bg-slate-50 rounded-2xl border border-slate-200 p-7 flex flex-col shadow-card">
+                        <span class="inline-block w-fit bg-sky-100 text-royal-700 text-xs font-bold px-3 py-1 rounded-full mb-3">Introductory Tier</span>
+                        <h3 class="text-xl font-extrabold text-navy-900">School Basic</h3>
+                        <div class="mt-3 mb-5">
+                            <span class="text-3xl font-extrabold text-navy-900">₹4,000–7,000</span>
+                            <span class="text-xs text-slate-500 block mt-0.5">Estimated Institutional Kit Range</span>
+                        </div>
+                        <div class="space-y-3 text-sm text-slate-600 flex-1">
+                            <div>
+                                <div class="text-xs font-bold text-navy-900 uppercase tracking-wider mb-1">Included Components</div>
+                                <p>Frame + motors + ESC + propellers + Arduino/ESP32 + RC set + LEDs/buzzer + basic sensors.</p>
+                            </div>
+                            <div class="pt-2 border-t border-slate-200">
+                                <div class="text-xs font-bold text-navy-900 uppercase tracking-wider mb-1">Training Use</div>
+                                <p>Introductory STEM, assembly and flight-control demonstrations.</p>
+                            </div>
+                        </div>
+                        <button type="button" onclick="inquireItem('Drone Training Kits', 'School Basic Drone Kit (₹4,000–7,000)')"
+                                class="mt-6 w-full py-3 px-4 rounded-xl bg-navy-900 hover:bg-royal-600 text-white text-sm font-bold transition-colors">
+                            Request Kit Quote
+                        </button>
+                    </div>
+
+                    <!-- Tier 2: College Intermediate (Highlighted Most Popular) -->
+                    <div class="bg-navy-900 text-white rounded-2xl border-2 border-cyanbrand-500 p-7 flex flex-col shadow-2xl relative">
+                        <span class="absolute -top-3.5 right-6 bg-gradient-to-r from-amberbrand-500 to-amberbrand-600 text-white text-xs font-extrabold px-4 py-1 rounded-full shadow-md uppercase tracking-wider">
+                            Most Popular
+                        </span>
+                        <span class="inline-block w-fit bg-cyanbrand-500/20 text-cyanbrand-400 text-xs font-bold px-3 py-1 rounded-full mb-3">Standard Engineering Tier</span>
+                        <h3 class="text-xl font-extrabold text-white">College Intermediate</h3>
+                        <div class="mt-3 mb-5">
+                            <span class="text-3xl font-extrabold text-cyanbrand-400">₹7,000–13,000</span>
+                            <span class="text-xs text-slate-400 block mt-0.5">Estimated Institutional Kit Range</span>
+                        </div>
+                        <div class="space-y-3 text-sm text-slate-300 flex-1">
+                            <div>
+                                <div class="text-xs font-bold text-amberbrand-400 uppercase tracking-wider mb-1">Included Components</div>
+                                <p>Basic kit + flight controller + Li-Po battery + charger + PDB + GPS + telemetry.</p>
+                            </div>
+                            <div class="pt-2 border-t border-white/10">
+                                <div class="text-xs font-bold text-amberbrand-400 uppercase tracking-wider mb-1">Training Use</div>
+                                <p>Embedded systems, control, navigation and drone workshops.</p>
+                            </div>
+                        </div>
+                        <button type="button" onclick="inquireItem('Drone Training Kits', 'College Intermediate Drone Kit (₹7,000–13,000)')"
+                                class="mt-6 w-full py-3 px-4 rounded-xl bg-gradient-to-r from-royal-600 to-cyanbrand-500 hover:from-royal-700 hover:to-cyanbrand-600 text-white text-sm font-bold shadow-lg transition-all">
+                            Request Kit Quote
+                        </button>
+                    </div>
+
+                    <!-- Tier 3: College Advanced / FPV -->
+                    <div class="bg-slate-50 rounded-2xl border border-slate-200 p-7 flex flex-col shadow-card">
+                        <span class="inline-block w-fit bg-orange-100 text-amberbrand-700 text-xs font-bold px-3 py-1 rounded-full mb-3">Research &amp; FPV Tier</span>
+                        <h3 class="text-xl font-extrabold text-navy-900">College Advanced / FPV</h3>
+                        <div class="mt-3 mb-5">
+                            <span class="text-3xl font-extrabold text-navy-900">₹11,000–22,000+</span>
+                            <span class="text-xs text-slate-500 block mt-0.5">Estimated Institutional Kit Range</span>
+                        </div>
+                        <div class="space-y-3 text-sm text-slate-600 flex-1">
+                            <div>
+                                <div class="text-xs font-bold text-navy-900 uppercase tracking-wider mb-1">Included Components</div>
+                                <p>Intermediate kit + FPV camera + display/goggles + advanced sensors.</p>
+                            </div>
+                            <div class="pt-2 border-t border-slate-200">
+                                <div class="text-xs font-bold text-navy-900 uppercase tracking-wider mb-1">Training Use</div>
+                                <p>Advanced robotics, IoT and FPV demonstrations.</p>
+                            </div>
+                        </div>
+                        <button type="button" onclick="inquireItem('Drone Training Kits', 'College Advanced / FPV Drone Kit (₹11,000–22,000+)')"
+                                class="mt-6 w-full py-3 px-4 rounded-xl bg-navy-900 hover:bg-royal-600 text-white text-sm font-bold transition-colors">
+                            Request Kit Quote
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Interactive 18-Item Drone Component Specification Table -->
+                <div class="bg-slate-50 rounded-2xl border border-slate-200 p-6 sm:p-8 mb-16 reveal">
+                    <div class="flex flex-col lg:flex-row lg:items-center justify-between gap-4 mb-6">
+                        <div>
+                            <h3 class="text-xl font-extrabold text-navy-900">18-Item Educational Drone Component Specification</h3>
+                            <p class="text-xs sm:text-sm text-slate-600 mt-1">Filter by subsystem or search specific hardware specifications.</p>
+                        </div>
+                        <div class="relative w-full lg:w-64">
+                            <i class="fa-solid fa-magnifying-glass absolute left-3.5 top-1/2 -translate-y-1/2 text-slate-400 text-sm"></i>
+                            <input type="text" id="droneSearchInput" oninput="renderDroneTable()" placeholder="Search component..."
+                                   class="w-full pl-10 pr-4 py-2 rounded-xl border border-slate-300 bg-white text-sm focus:outline-none focus:ring-2 focus:ring-royal-600">
+                        </div>
+                    </div>
+
+                    <div class="flex flex-wrap gap-2 mb-5">
+                        <button type="button" onclick="filterDroneComponents('all', this)" class="drone-filter-btn px-4 py-1.5 rounded-lg text-xs font-bold bg-navy-900 text-white">All (18)</button>
+                        <button type="button" onclick="filterDroneComponents('propulsion', this)" class="drone-filter-btn px-4 py-1.5 rounded-lg text-xs font-semibold bg-white border border-slate-200 text-slate-700 hover:bg-slate-100">Propulsion &amp; Frame</button>
+                        <button type="button" onclick="filterDroneComponents('electronics', this)" class="drone-filter-btn px-4 py-1.5 rounded-lg text-xs font-semibold bg-white border border-slate-200 text-slate-700 hover:bg-slate-100">Electronics &amp; Power</button>
+                        <button type="button" onclick="filterDroneComponents('sensors', this)" class="drone-filter-btn px-4 py-1.5 rounded-lg text-xs font-semibold bg-white border border-slate-200 text-slate-700 hover:bg-slate-100">Sensors &amp; FPV</button>
+                    </div>
+
+                    <div class="overflow-x-auto bg-white rounded-xl border border-slate-200">
+                        <table class="w-full text-left border-collapse text-sm">
+                            <thead>
+                                <tr class="bg-navy-900 text-white text-xs uppercase tracking-wider">
+                                    <th class="py-3.5 px-4 font-semibold w-14">#</th>
+                                    <th class="py-3.5 px-4 font-semibold">Component</th>
+                                    <th class="py-3.5 px-4 font-semibold">Specification / Notes</th>
+                                    <th class="py-3.5 px-4 font-semibold w-28">Qty</th>
+                                </tr>
+                            </thead>
+                            <tbody id="droneTableBody" class="divide-y divide-slate-200"></tbody>
+                        </table>
+                    </div>
+                </div>
+
+                <!-- Mandatory Drone Safety Guidelines (#drone-safety) -->
+                <div id="drone-safety" class="scroll-mt-24 reveal">
+                    <div class="flex items-center gap-3 mb-6">
+                        <div class="w-10 h-10 rounded-xl bg-red-100 text-red-600 flex items-center justify-center shrink-0">
+                            <i class="fa-solid fa-triangle-exclamation text-lg"></i>
+                        </div>
+                        <div>
+                            <h3 class="text-xl sm:text-2xl font-extrabold text-navy-900">Mandatory Drone Safety Guidelines</h3>
+                            <p class="text-xs sm:text-sm text-slate-600">Strict operational protocols enforced during all school and college drone training sessions.</p>
+                        </div>
+                    </div>
+
+                    <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-5">
+                        <div class="bg-amber-50 border border-amber-200 rounded-2xl p-5">
+                            <div class="w-10 h-10 rounded-xl bg-amber-500 text-white flex items-center justify-center mb-3">
+                                <i class="fa-solid fa-battery-three-quarters"></i>
+                            </div>
+                            <h4 class="font-bold text-navy-900 text-sm mb-1.5">Battery Safety</h4>
+                            <p class="text-xs text-slate-700 leading-relaxed">Use a proper Li-Po balance charger and never charge damaged or swollen batteries.</p>
+                        </div>
+                        <div class="bg-red-50 border border-red-200 rounded-2xl p-5">
+                            <div class="w-10 h-10 rounded-xl bg-red-600 text-white flex items-center justify-center mb-3">
+                                <i class="fa-solid fa-fan"></i>
+                            </div>
+                            <h4 class="font-bold text-navy-900 text-sm mb-1.5">Propeller Safety</h4>
+                            <p class="text-xs text-slate-700 leading-relaxed">Remove propellers during wiring/programming and bench testing.</p>
+                        </div>
+                        <div class="bg-sky-50 border border-sky-200 rounded-2xl p-5">
+                            <div class="w-10 h-10 rounded-xl bg-royal-600 text-white flex items-center justify-center mb-3">
+                                <i class="fa-solid fa-location-crosshairs"></i>
+                            </div>
+                            <h4 class="font-bold text-navy-900 text-sm mb-1.5">Flight Area</h4>
+                            <p class="text-xs text-slate-700 leading-relaxed">Conduct flight training only in an appropriate open area with supervision and applicable local rules.</p>
+                        </div>
+                        <div class="bg-emerald-50 border border-emerald-200 rounded-2xl p-5">
+                            <div class="w-10 h-10 rounded-xl bg-emerald-600 text-white flex items-center justify-center mb-3">
+                                <i class="fa-solid fa-user-shield"></i>
+                            </div>
+                            <h4 class="font-bold text-navy-900 text-sm mb-1.5">Beginner Training</h4>
+                            <p class="text-xs text-slate-700 leading-relaxed">Start with assembly, simulation and controlled tests before free flight.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 6. LEADERSHIP & CORE TEAM (#leadership) -->
+        <section id="leadership" class="py-20 bg-slate-50 border-t border-slate-200">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+                <div class="text-center max-w-3xl mx-auto mb-14 reveal">
+                    <span class="text-royal-600 font-semibold text-sm uppercase tracking-wider">Executive Leadership</span>
+                    <h2 class="text-3xl sm:text-4xl font-extrabold text-navy-900 mt-2">Leadership &amp; Core Team</h2>
+                    <p class="text-slate-600 mt-3 text-base">Dedicated engineering and education leaders driving experiential STEM innovation across Uttar Pradesh.</p>
+                </div>
+
+                <div class="grid grid-cols-1 md:grid-cols-3 gap-8 reveal">
+                    <!-- Mr. Nishant Mishra -->
+                    <article class="bg-white rounded-2xl border border-slate-200 shadow-card p-7 flex flex-col relative overflow-hidden">
+                        <div class="absolute top-0 left-0 right-0 h-1.5 bg-gradient-to-r from-royal-600 via-cyanbrand-500 to-amberbrand-500"></div>
+                        <div class="flex items-center gap-4 mb-5">
+                            <div class="w-16 h-16 rounded-2xl bg-gradient-to-br from-royal-600 to-cyanbrand-500 text-white flex items-center justify-center font-heading font-extrabold text-2xl shadow-md shrink-0">NM</div>
+                            <div>
+                                <h3 class="text-lg font-extrabold text-navy-900">Mr. Nishant Mishra</h3>
+                                <p class="text-xs font-bold text-royal-600 uppercase tracking-wider mt-0.5">Chief Executive Officer (CEO)</p>
+                            </div>
+                        </div>
+                        <p class="text-sm text-slate-600 leading-relaxed flex-1">
+                            Leads institutional vision, DIOS &amp; university collaborations, and NEP 2020 STEM workshops across Ayodhya, Lucknow, and Uttar Pradesh.
+                        </p>
+                        <div class="mt-6 pt-4 border-t border-slate-100">
+                            <a href="https://www.youtube.com/@DRCTechAcademy" target="_blank" rel="noopener noreferrer"
+                               class="w-full inline-flex items-center justify-center gap-2 bg-red-600 hover:bg-red-700 text-white text-xs font-bold py-2.5 px-4 rounded-xl transition-colors">
+                                <i class="fa-brands fa-youtube text-base"></i>
+                                <span>YouTube: @DRCTechAcademy</span>
+                            </a>
+                        </div>
+                    </article>
+
+                    <!-- Mr. Aankit Gupta -->
+                    <article class="bg-white rounded-2xl border border-slate-200 shadow-card p-7 flex flex-col relative overflow-hidden">
+                        <div class="absolute top-0 left-0 right-0 h-1.5 bg-gradient-to-r from-cyanbrand-500 to-royal-600"></div>
+                        <div class="flex items-center gap-4 mb-5">
+                            <div class="w-16 h-16 rounded-2xl bg-gradient-to-br from-navy-900 to-royal-600 text-white flex items-center justify-center font-heading font-extrabold text-2xl shadow-md shrink-0">AG</div>
+                            <div>
+                                <h3 class="text-lg font-extrabold text-navy-900">Mr. Aankit Gupta</h3>
+                                <p class="text-xs font-bold text-cyanbrand-600 uppercase tracking-wider mt-0.5">IT Head</p>
+                            </div>
+                        </div>
+                        <p class="text-sm text-slate-600 leading-relaxed flex-1">
+                            Oversees IT architecture, IoT cloud platforms, embedded software ecosystems, and digital infrastructure for institutional workshops and STEM labs.
+                        </p>
+                        <div class="mt-6 pt-4 border-t border-slate-100 flex items-center justify-between text-xs font-semibold text-royal-600">
+                            <span class="text-slate-500 font-medium">Technology &amp; Cloud</span>
+                            <span><i class="fa-solid fa-server mr-1"></i> IT &amp; IoT Systems</span>
+                        </div>
+                    </article>
+
+                    <!-- Mr. Manoj Srivastava -->
+                    <article class="bg-white rounded-2xl border border-slate-200 shadow-card p-7 flex flex-col relative overflow-hidden">
+                        <div class="absolute top-0 left-0 right-0 h-1.5 bg-gradient-to-r from-amberbrand-400 to-amberbrand-600"></div>
+                        <div class="flex items-center gap-4 mb-5">
+                            <div class="w-16 h-16 rounded-2xl bg-gradient-to-br from-amberbrand-500 to-amberbrand-600 text-white flex items-center justify-center font-heading font-extrabold text-2xl shadow-md shrink-0">MS</div>
+                            <div>
+                                <h3 class="text-lg font-extrabold text-navy-900">Mr. Manoj Srivastava</h3>
+                                <p class="text-xs font-bold text-amberbrand-600 uppercase tracking-wider mt-0.5">Training Head</p>
+                            </div>
+                        </div>
+                        <p class="text-sm text-slate-600 leading-relaxed flex-1">
+                            Directs 70/30 hands-on curriculum design, trainer excellence, Atal Tinkering Lab (ATL) mentoring, and on-campus workshop execution.
+                        </p>
+                        <div class="mt-6 pt-4 border-t border-slate-100 flex items-center justify-between text-xs font-semibold text-amberbrand-600">
+                            <span class="text-slate-500 font-medium">Curriculum &amp; Pedagogy</span>
+                            <span><i class="fa-solid fa-chalkboard-user mr-1"></i> Hands-On Training</span>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- 7. OFFICIAL YOUTUBE SHOWCASE (#media) & INTERACTIVE GALLERY (#gallery) -->
+        <section id="media" class="py-20 bg-navy-950 text-white">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 reveal">
+                <div class="bg-gradient-to-br from-navy-900 to-navy-800 border border-white/15 rounded-2xl p-6 sm:p-10 shadow-2xl">
+                    <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-center">
+                        <!-- Left: Featured 16:9 YouTube Embed Player -->
+                        <div class="lg:col-span-7">
+                            <div class="relative w-full aspect-video rounded-2xl overflow-hidden border border-white/15 shadow-xl bg-black">
+                                <iframe
+                                    class="absolute inset-0 w-full h-full"
+                                    src="https://www.youtube.com/embed/ulzJ1_pe7Gg"
+                                    title="Drone Technology Workshop | DRC Tech Academy"
+                                    frameborder="0"
+                                    allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                                    referrerpolicy="strict-origin-when-cross-origin"
+                                    allowfullscreen>
+                                </iframe>
+                            </div>
+                        </div>
+
+                        <!-- Right: Official Channel & Workshop Video Details -->
+                        <div class="lg:col-span-5 space-y-5">
+                            <div class="inline-flex items-center gap-2 bg-red-600/20 border border-red-500/40 text-red-400 px-3.5 py-1.5 rounded-full text-xs font-bold uppercase tracking-wider">
+                                <i class="fa-brands fa-youtube text-sm text-red-500"></i>
+                                <span>Official Channel • @DRCTechAcademy</span>
+                            </div>
+
+                            <div>
+                                <h2 class="text-2xl sm:text-3xl font-extrabold text-white leading-tight">
+                                    Drone Technology Workshop
+                                </h2>
+                                <p class="text-sm sm:text-base text-slate-300 mt-3 leading-relaxed">
+                                    DRC Tech Academy recently conducted an interactive Drone Technology Workshop aimed at bridging the gap between academic theory and real-world engineering.
+                                </p>
+                            </div>
+
+                            <div class="flex flex-col sm:flex-row lg:flex-col gap-3 pt-2">
+                                <a href="https://www.youtube.com/watch?v=ulzJ1_pe7Gg" target="_blank" rel="noopener noreferrer"
+                                   class="inline-flex items-center justify-center gap-2.5 bg-gradient-to-r from-royal-600 to-cyanbrand-500 hover:from-royal-700 hover:to-cyanbrand-600 text-white font-bold px-6 py-3.5 rounded-xl shadow-lg transition-all">
+                                    <i class="fa-solid fa-play"></i>
+                                    <span>Watch Full Video on YouTube</span>
+                                    <i class="fa-solid fa-arrow-up-right-from-square text-xs"></i>
+                                </a>
+                                <a href="https://www.youtube.com/@DRCTechAcademy" target="_blank" rel="noopener noreferrer"
+                                   class="inline-flex items-center justify-center gap-2.5 bg-red-600 hover:bg-red-700 text-white font-bold px-6 py-3.5 rounded-xl shadow-lg transition-all">
+                                    <i class="fa-brands fa-youtube text-lg"></i>
+                                    <span>Subscribe to @DRCTechAcademy</span>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 8. NEW SECTION: INSTITUTIONAL FAQ ACCORDION (#faq) -->
+        <section id="faq" class="py-20 bg-slate-50 border-t border-slate-200">
+            <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
+                <div class="text-center mb-12 reveal">
+                    <span class="text-royal-600 font-semibold text-sm uppercase tracking-wider">Institutional Queries</span>
+                    <h2 class="text-3xl sm:text-4xl font-extrabold text-navy-900 mt-2">Frequently Asked Questions</h2>
+                    <p class="text-slate-600 mt-2 text-base">Answers for School Principals, DIOS Officials, College Directors, and Heads of Department.</p>
+                </div>
+
+                <div class="space-y-3 reveal" id="faqAccordion">
+                    <!-- FAQ 1 -->
+                    <div class="bg-white border border-slate-200 rounded-2xl overflow-hidden">
+                        <button type="button" onclick="toggleFaq(this)" class="w-full px-6 py-4 text-left flex items-center justify-between gap-4 font-bold text-navy-900 text-sm sm:text-base hover:bg-slate-50 transition-colors">
+                            <span>How are your workshops aligned with NEP 2020 and Atal Tinkering Labs (ATL)?</span>
+                            <i class="fa-solid fa-chevron-down text-royal-600 transition-transform duration-200"></i>
+                        </button>
+                        <div class="faq-answer hidden px-6 pb-5 text-sm text-slate-600 leading-relaxed border-t border-slate-100 pt-3">
+                            Our curriculum directly implements NEP 2020's emphasis on experiential STEM learning, coding, and vocational skill development through a 70% practical / 30% core concept model. We also mentor students specifically for Atal Tinkering Lab (ATL) innovation challenges and district/state science exhibitions.
+                        </div>
+                    </div>
+                    <!-- FAQ 2 -->
+                    <div class="bg-white border border-slate-200 rounded-2xl overflow-hidden">
+                        <button type="button" onclick="toggleFaq(this)" class="w-full px-6 py-4 text-left flex items-center justify-between gap-4 font-bold text-navy-900 text-sm sm:text-base hover:bg-slate-50 transition-colors">
+                            <span>Does the school or college need to purchase hardware kits before the workshop?</span>
+                            <i class="fa-solid fa-chevron-down text-royal-600 transition-transform duration-200"></i>
+                        </button>
+                        <div class="faq-answer hidden px-6 pb-5 text-sm text-slate-600 leading-relaxed border-t border-slate-100 pt-3">
+                            No. DR Cognitive Tech Academy brings complete, safe, age-appropriate robotics, IoT, and sensor practice kits for all participants during the 1-Day Workshop. Institutions or students may optionally order take-away DIY STEM Project Kits or Drone Training Kits for permanent lab setup.
+                        </div>
+                    </div>
+                    <!-- FAQ 3 -->
+                    <div class="bg-white border border-slate-200 rounded-2xl overflow-hidden">
+                        <button type="button" onclick="toggleFaq(this)" class="w-full px-6 py-4 text-left flex items-center justify-between gap-4 font-bold text-navy-900 text-sm sm:text-base hover:bg-slate-50 transition-colors">
+                            <span>What safety protocols are followed during Drone and Robotics sessions?</span>
+                            <i class="fa-solid fa-chevron-down text-royal-600 transition-transform duration-200"></i>
+                        </button>
+                        <div class="faq-answer hidden px-6 pb-5 text-sm text-slate-600 leading-relaxed border-t border-slate-100 pt-3">
+                            School Junior Track sessions use zero-soldering, low-voltage plug-and-play electronics. For Drone Training Kits, we strictly enforce four mandatory protocols: proper Li-Po balance charging, propeller removal during wiring/bench testing, supervised open-area flight training, and simulation/controlled tests before free flight.
+                        </div>
+                    </div>
+                    <!-- FAQ 4 -->
+                    <div class="bg-white border border-slate-200 rounded-2xl overflow-hidden">
+                        <button type="button" onclick="toggleFaq(this)" class="w-full px-6 py-4 text-left flex items-center justify-between gap-4 font-bold text-navy-900 text-sm sm:text-base hover:bg-slate-50 transition-colors">
+                            <span>Will students receive an official certificate after completing the workshop?</span>
+                            <i class="fa-solid fa-chevron-down text-royal-600 transition-transform duration-200"></i>
+                        </button>
+                        <div class="faq-answer hidden px-6 pb-5 text-sm text-slate-600 leading-relaxed border-t border-slate-100 pt-3">
+                            Yes. Every participating student receives an Official Certificate of Participation issued by DR Cognitive Tech Academy Private Limited (CIN: U43299UP2024PTC208177), valuable for academic portfolios and innovation competitions.
+                        </div>
+                    </div>
+                    <!-- FAQ 5 -->
+                    <div class="bg-white border border-slate-200 rounded-2xl overflow-hidden">
+                        <button type="button" onclick="toggleFaq(this)" class="w-full px-6 py-4 text-left flex items-center justify-between gap-4 font-bold text-navy-900 text-sm sm:text-base hover:bg-slate-50 transition-colors">
+                            <span>How can a DIOS office, school, or college schedule a workshop or request a formal proposal?</span>
+                            <i class="fa-solid fa-chevron-down text-royal-600 transition-transform duration-200"></i>
+                        </button>
+                        <div class="faq-answer hidden px-6 pb-5 text-sm text-slate-600 leading-relaxed border-t border-slate-100 pt-3">
+                            Simply submit the Institutional Proposal &amp; Kit Quote form below or call us directly at +91-98898 66301. Our team will promptly share a customized formal proposal PDF and coordinate dates seamlessly within your academic timetable.
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 9. ENHANCED INSTITUTIONAL PROPOSAL & KIT QUOTE FORM (#proposal) -->
+        <section id="proposal" class="py-20 bg-white border-t border-slate-200">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+                <div class="text-center max-w-3xl mx-auto mb-14 reveal">
+                    <span class="text-royal-600 font-semibold text-sm uppercase tracking-wider">Institutional Partnerships</span>
+                    <h2 class="text-3xl sm:text-4xl font-extrabold text-navy-900 mt-2">Request a Proposal or Kit Quote</h2>
+                    <p class="text-slate-600 mt-3 text-base">Submit your requirements for 1-Day Workshops, DIY STEM Project Kits, Drone Training Kits, or ATL Lab Setup.</p>
+                </div>
+
+                <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-start">
+                    <!-- Corporate Contact Card -->
+                    <div class="lg:col-span-5 bg-navy-900 text-white rounded-2xl p-8 shadow-xl space-y-6 reveal">
+                        <div>
+                            <span class="text-xs font-bold text-amberbrand-400 uppercase tracking-wider">Corporate Headquarters</span>
+                            <h3 class="text-xl font-extrabold text-white mt-1">DR Cognitive Tech Academy Private Limited</h3>
+                            <p class="text-xs text-slate-400 mt-1">CIN: U43299UP2024PTC208177</p>
+                        </div>
+
+                        <div class="space-y-4 text-sm">
+                            <div class="flex items-start gap-3.5">
+                                <div class="w-10 h-10 rounded-xl bg-navy-800 border border-white/10 flex items-center justify-center text-cyanbrand-400 shrink-0"><i class="fa-solid fa-location-dot"></i></div>
+                                <div>
+                                    <div class="text-xs text-slate-400 font-medium">Registered Office</div>
+                                    <div class="text-slate-200 mt-0.5 leading-relaxed">HIG 5, Awadh Bihar, Kaushal Puri,<br>Faizabad - 224001, Uttar Pradesh</div>
+                                </div>
+                            </div>
+                            <div class="flex items-start gap-3.5">
+                                <div class="w-10 h-10 rounded-xl bg-navy-800 border border-white/10 flex items-center justify-center text-cyanbrand-400 shrink-0"><i class="fa-solid fa-phone"></i></div>
+                                <div>
+                                    <div class="text-xs text-slate-400 font-medium">Direct Phone</div>
+                                    <a href="tel:+919889866301" class="text-white font-semibold hover:text-cyanbrand-400 mt-0.5 block">+91-98898 66301</a>
+                                </div>
+                            </div>
+                            <div class="flex items-start gap-3.5">
+                                <div class="w-10 h-10 rounded-xl bg-navy-800 border border-white/10 flex items-center justify-center text-cyanbrand-400 shrink-0"><i class="fa-solid fa-envelope"></i></div>
+                                <div>
+                                    <div class="text-xs text-slate-400 font-medium">Official Email</div>
+                                    <a href="mailto:info@drctechacademy.com" class="text-white font-semibold hover:text-cyanbrand-400 mt-0.5 block">info@drctechacademy.com</a>
+                                </div>
+                            </div>
+                            <div class="flex items-start gap-3.5">
+                                <div class="w-10 h-10 rounded-xl bg-navy-800 border border-white/10 flex items-center justify-center text-cyanbrand-400 shrink-0"><i class="fa-solid fa-globe"></i></div>
+                                <div>
+                                    <div class="text-xs text-slate-400 font-medium">Website</div>
+                                    <span class="text-slate-200 mt-0.5 block">www.drctechacademy.com</span>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="pt-4 border-t border-white/10">
+                            <a href="https://www.youtube.com/@DRCTechAcademy" target="_blank" rel="noopener noreferrer"
+                               class="w-full inline-flex items-center justify-center gap-2.5 bg-red-600 hover:bg-red-700 text-white text-sm font-semibold py-3 px-4 rounded-xl transition-colors">
+                                <i class="fa-brands fa-youtube text-base"></i>
+                                <span>YouTube: @DRCTechAcademy</span>
+                            </a>
+                        </div>
+                    </div>
+
+                    <!-- Interactive Proposal & Kit Quote Form -->
+                    <div class="lg:col-span-7 bg-slate-50 rounded-2xl p-6 sm:p-8 shadow-card border border-slate-200 reveal">
+                        <form id="proposalForm" class="space-y-5">
+                            <div class="grid grid-cols-1 sm:grid-cols-2 gap-5">
+                                <div>
+                                    <label for="inquiryType" class="block text-xs font-bold text-navy-900 uppercase tracking-wider mb-1.5">Program / Inquiry Type *</label>
+                                    <select id="inquiryType" required class="w-full px-4 py-2.5 rounded-xl border border-slate-300 text-sm bg-white focus:outline-none focus:ring-2 focus:ring-royal-600">
+                                        <option value="1-Day School Workshop">1-Day School Workshop (Classes 6–12)</option>
+                                        <option value="1-Day College Workshop">1-Day College Workshop (UG &amp; PG)</option>
+                                        <option value="DIY STEM Project Kits">DIY STEM Project Kits (Class 5–12)</option>
+                                        <option value="Drone Training Kits">Drone Training Kits (School / College)</option>
+                                        <option value="ATL / STEM Lab Setup">ATL / STEM Lab Setup</option>
+                                    </select>
+                                </div>
+                                <div>
+                                    <label for="instName" class="block text-xs font-bold text-navy-900 uppercase tracking-wider mb-1.5">Institution Name *</label>
+                                    <input type="text" id="instName" required placeholder="e.g., St. Xavier's Inter College / SRGI"
+                                           class="w-full px-4 py-2.5 rounded-xl border border-slate-300 text-sm bg-white focus:outline-none focus:ring-2 focus:ring-royal-600">
+                                </div>
+                            </div>
+
+                            <div class="grid grid-cols-1 sm:grid-cols-2 gap-5">
+                                <div>
+                                    <label for="districtCity" class="block text-xs font-bold text-navy-900 uppercase tracking-wider mb-1.5">District / City *</label>
+                                    <input type="text" id="districtCity" required placeholder="e.g., Ayodhya / Lucknow, UP"
+                                           class="w-full px-4 py-2.5 rounded-xl border border-slate-300 text-sm bg-white focus:outline-none focus:ring-2 focus:ring-royal-600">
+                                </div>
+                                <div>
+                                    <label for="contactPerson" class="block text-xs font-bold text-navy-900 uppercase tracking-wider mb-1.5">Contact Person &amp; Designation *</label>
+                                    <input type="text" id="contactPerson" required placeholder="e.g., Dr. R. K. Verma, Principal"
+                                           class="w-full px-4 py-2.5 rounded-xl border border-slate-300 text-sm bg-white focus:outline-none focus:ring-2 focus:ring-royal-600">
+                                </div>
+                            </div>
+
+                            <div class="grid grid-cols-1 sm:grid-cols-3 gap-5">
+                                <div>
+                                    <label for="contactPhone" class="block text-xs font-bold text-navy-900 uppercase tracking-wider mb-1.5">Phone *</label>
+                                    <input type="tel" id="contactPhone" required placeholder="+91-XXXXXXXXXX"
+                                           class="w-full px-4 py-2.5 rounded-xl border border-slate-300 text-sm bg-white focus:outline-none focus:ring-2 focus:ring-royal-600">
+                                </div>
+                                <div>
+                                    <label for="contactEmail" class="block text-xs font-bold text-navy-900 uppercase tracking-wider mb-1.5">Official Email *</label>
+                                    <input type="email" id="contactEmail" required placeholder="info@school.edu.in"
+                                           class="w-full px-4 py-2.5 rounded-xl border border-slate-300 text-sm bg-white focus:outline-none focus:ring-2 focus:ring-royal-600">
+                                </div>
+                                <div>
+                                    <label for="estCount" class="block text-xs font-bold text-navy-900 uppercase tracking-wider mb-1.5">Est. Students / Kits</label>
+                                    <input type="number" id="estCount" min="1" placeholder="e.g., 50"
+                                           class="w-full px-4 py-2.5 rounded-xl border border-slate-300 text-sm bg-white focus:outline-none focus:ring-2 focus:ring-royal-600">
+                                </div>
+                            </div>
+
+                            <div>
+                                <label for="inquiryNotes" class="block text-xs font-bold text-navy-900 uppercase tracking-wider mb-1.5">Selected Kit / Project Notes &amp; Preferred Dates</label>
+                                <textarea id="inquiryNotes" rows="3" placeholder="Auto-filled when clicking 'Inquire for Kit' or 'Request Kit Quote', or enter your custom requirements..."
+                                          class="w-full px-4 py-2.5 rounded-xl border border-slate-300 text-sm bg-white focus:outline-none focus:ring-2 focus:ring-royal-600"></textarea>
+                            </div>
+
+                            <button type="submit"
+                                    class="w-full inline-flex items-center justify-center gap-2.5 bg-gradient-to-r from-navy-900 to-royal-600 hover:from-royal-600 hover:to-cyanbrand-600 text-white font-bold py-3.5 px-6 rounded-xl shadow-md transition-all">
+                                <i class="fa-solid fa-paper-plane"></i>
+                                <span>Submit Official Proposal / Quote Request</span>
+                            </button>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- 10. FORMAL CORPORATE FOOTER -->
+    <footer class="bg-navy-950 text-slate-300 border-t border-navy-800 pt-16 pb-8">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-10 pb-12 border-b border-navy-800">
+                <!-- Col 1: Brand & CIN -->
+                <div class="space-y-4">
+                    <div class="flex items-center gap-3">
+                        <div class="w-11 h-11 rounded-xl bg-navy-900 border border-navy-700 flex items-center justify-center p-1.5 shrink-0">
+                            <svg class="w-full h-full" viewBox="0 0 100 100" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+                                <path d="M47 6L12 26V74L47 94V83L22 68.5V31.5L47 17V6Z" fill="url(#drcBlueGrad)"/>
+                                <path d="M47 24L29 34.5V65.5L47 76V66L38 60.5V54H47V46H38V39.5L47 34V24Z" fill="url(#drcBlueGrad)"/>
+                                <path d="M53 6L88 26V74L53 94V83L78 68.5V31.5L53 17V6Z" fill="url(#drcOrangeGrad)"/>
+                                <path d="M53 24L67 32L53 40V24Z" fill="url(#drcBlueGrad)"/>
+                                <path d="M71 36.5L53 47V56L62 51V60.5L53 66V76L71 65.5V36.5Z" fill="url(#drcOrangeGrad)"/>
+                            </svg>
+                        </div>
+                        <div>
+                            <div class="font-heading font-extrabold text-white text-sm">DRC TECH ACADEMY</div>
+                            <div class="text-[10px] font-semibold text-cyanbrand-400 uppercase tracking-wider">DR Cognitive Tech Academy Pvt. Ltd.</div>
+                        </div>
+                    </div>
+                    <p class="text-xs text-slate-400 leading-relaxed">
+                        Empowering Young Minds through STEM &amp; Innovation. NEP 2020 &amp; Industry 4.0 aligned workshops, DIY STEM kits, and drone training.
+                    </p>
+                    <div class="text-xs font-semibold text-amberbrand-400">CIN: U43299UP2024PTC208177</div>
+                </div>
+
+                <!-- Col 2: Quick Navigation -->
+                <div>
+                    <h4 class="font-heading font-bold text-white text-sm uppercase tracking-wider mb-4">Quick Navigation</h4>
+                    <ul class="space-y-2.5 text-sm">
+                        <li><a href="#home" class="hover:text-cyanbrand-400 transition-colors">Home</a></li>
+                        <li><a href="#methodology" class="hover:text-cyanbrand-400 transition-colors">70/30 Methodology</a></li>
+                        <li><a href="#leadership" class="hover:text-cyanbrand-400 transition-colors">Leadership Team</a></li>
+                        <li><a href="#gallery" class="hover:text-cyanbrand-400 transition-colors">Workshop Gallery</a></li>
+                        <li><a href="#faq" class="hover:text-cyanbrand-400 transition-colors">Institutional FAQ</a></li>
+                    </ul>
+                </div>
+
+                <!-- Col 3: Programs & Kits -->
+                <div>
+                    <h4 class="font-heading font-bold text-white text-sm uppercase tracking-wider mb-4">Programs &amp; Kits</h4>
+                    <ul class="space-y-2.5 text-sm">
+                        <li><a href="#workshops" class="hover:text-cyanbrand-400 transition-colors">1-Day School &amp; College Workshops</a></li>
+                        <li><a href="#stem-projects" class="hover:text-cyanbrand-400 transition-colors">DIY STEM Projects (Class 5–12)</a></li>
+                        <li><a href="#drone-kits" class="hover:text-cyanbrand-400 transition-colors">Drone Training Kits &amp; Pricing</a></li>
+                        <li><a href="#drone-safety" class="hover:text-cyanbrand-400 transition-colors">Drone Safety Guidelines</a></li>
+                    </ul>
+                </div>
+
+                <!-- Col 4: Contact & YouTube -->
+                <div>
+                    <h4 class="font-heading font-bold text-white text-sm uppercase tracking-wider mb-4">Registered Office</h4>
+                    <ul class="space-y-2.5 text-xs text-slate-400">
+                        <li class="flex items-start gap-2"><i class="fa-solid fa-location-dot text-cyanbrand-500 mt-0.5"></i><span>HIG 5, Awadh Bihar, Kaushal Puri, Faizabad - 224001, Uttar Pradesh</span></li>
+                        <li class="flex items-center gap-2"><i class="fa-solid fa-phone text-cyanbrand-500"></i><a href="tel:+919889866301" class="hover:text-white">+91-98898 66301</a></li>
+                        <li class="flex items-center gap-2"><i class="fa-solid fa-envelope text-cyanbrand-500"></i><a href="mailto:info@drctechacademy.com" class="hover:text-white">info@drctechacademy.com</a></li>
+                    </ul>
+                    <div class="mt-4">
+                        <a href="https://www.youtube.com/@DRCTechAcademy" target="_blank" rel="noopener noreferrer"
+                           class="inline-flex items-center gap-2 bg-red-600 hover:bg-red-700 text-white text-xs font-semibold px-3.5 py-2 rounded-lg transition-colors">
+                            <i class="fa-brands fa-youtube"></i>
+                            <span>@DRCTechAcademy</span>
+                        </a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="pt-6 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs text-slate-500">
+                <p>&copy; 2026 DR Cognitive Tech Academy Private Limited. All rights reserved.</p>
+                <p>www.drctechacademy.com | Aligned with NEP 2020 &amp; Industry 4.0</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- STEM PROJECT COMPONENTS MODAL -->
+    <div id="componentsModal" class="fixed inset-0 z-50 hidden bg-navy-950/80 backdrop-blur-sm flex items-center justify-center p-4" onclick="closeComponentsModal()">
+        <div class="bg-white rounded-2xl max-w-lg w-full p-6 sm:p-7 shadow-2xl border border-slate-200 relative" onclick="event.stopPropagation()">
+            <button type="button" onclick="closeComponentsModal()" aria-label="Close Modal"
+                    class="absolute top-4 right-4 w-9 h-9 rounded-full bg-slate-100 hover:bg-slate-200 text-navy-900 flex items-center justify-center">
+                <i class="fa-solid fa-xmark"></i>
+            </button>
+            <span id="compModalClass" class="inline-block bg-sky-100 text-royal-700 text-xs font-bold px-3 py-1 rounded-full mb-2"></span>
+            <h3 id="compModalTitle" class="text-xl font-extrabold text-navy-900"></h3>
+            <p id="compModalConcept" class="text-xs font-semibold text-amberbrand-600 mt-1 mb-4"></p>
+            <div class="bg-slate-50 rounded-xl p-4 border border-slate-200 mb-5">
+                <div class="text-xs font-bold text-navy-900 uppercase tracking-wider mb-2">Required Kit Components</div>
+                <ul id="compModalList" class="space-y-1.5 text-sm text-slate-700 list-disc pl-5"></ul>
+            </div>
+            <div class="flex gap-3">
+                <button type="button" id="compModalInquireBtn" class="flex-1 bg-royal-600 hover:bg-royal-700 text-white text-sm font-bold py-2.5 px-4 rounded-xl transition-colors">
+                    Inquire for This Kit
+                </button>
+                <button type="button" onclick="closeComponentsModal()" class="px-4 py-2.5 rounded-xl bg-slate-100 hover:bg-slate-200 text-navy-900 text-sm font-semibold">
+                    Close
+                </button>
+            </div>
+        </div>
+    </div>
+
+    <!-- GALLERY LIGHTBOX MODAL -->
+    <div id="lightboxModal" class="fixed inset-0 z-50 hidden bg-navy-950/90 backdrop-blur-sm flex items-center justify-center p-4" onclick="closeLightbox()">
+        <div class="relative max-w-4xl w-full bg-navy-900 rounded-2xl overflow-hidden border border-white/15 shadow-2xl" onclick="event.stopPropagation()">
+            <button type="button" onclick="closeLightbox()" aria-label="Close Lightbox"
+                    class="absolute top-3 right-3 z-10 w-10 h-10 rounded-full bg-navy-950/80 hover:bg-red-600 text-white flex items-center justify-center transition-colors">
+                <i class="fa-solid fa-xmark text-lg"></i>
+            </button>
+            <img id="lightboxImg" src="" alt="Gallery Preview" class="w-full max-h-[75vh] object-contain bg-black">
+            <div class="p-4 bg-navy-900 border-t border-white/10">
+                <p id="lightboxCaption" class="text-white font-semibold text-sm sm:text-base text-center"></p>
+            </div>
+        </div>
+    </div>
+
+    <!-- PROPOSAL CONFIRMATION & PRINT SUMMARY MODAL -->
+    <div id="confirmationModal" class="fixed inset-0 z-50 hidden bg-navy-950/80 backdrop-blur-sm flex items-center justify-center p-4">
+        <div id="printSummaryArea" class="bg-white rounded-2xl max-w-lg w-full p-6 sm:p-8 shadow-2xl border border-slate-200 relative">
+            <div class="text-center mb-6">
+                <div class="w-14 h-14 rounded-full bg-emerald-100 text-emerald-600 flex items-center justify-center mx-auto mb-3 text-2xl">
+                    <i class="fa-solid fa-circle-check"></i>
+                </div>
+                <h3 class="text-xl font-extrabold text-navy-900">Official Inquiry Recorded</h3>
+                <p class="text-xs text-slate-500 mt-1">DR Cognitive Tech Academy Private Limited (CIN: U43299UP2024PTC208177)</p>
+            </div>
+
+            <div class="bg-slate-50 rounded-xl p-4 border border-slate-200 text-sm space-y-2 mb-6">
+                <div class="flex justify-between border-b border-slate-200 pb-2">
+                    <span class="text-slate-500 font-medium">Reference No.:</span>
+                    <span id="summaryRefId" class="font-bold text-royal-700"></span>
+                </div>
+                <div class="flex justify-between"><span class="text-slate-500 font-medium">Inquiry Type:</span><span id="summaryType" class="font-semibold text-navy-900 text-right"></span></div>
+                <div class="flex justify-between"><span class="text-slate-500 font-medium">Institution:</span><span id="summaryInst" class="font-semibold text-navy-900 text-right"></span></div>
+                <div class="flex justify-between"><span class="text-slate-500 font-medium">Contact Person:</span><span id="summaryPerson" class="font-semibold text-navy-900 text-right"></span></div>
+                <div class="flex justify-between"><span class="text-slate-500 font-medium">District / City:</span><span id="summaryCity" class="font-semibold text-navy-900 text-right"></span></div>
+                <div id="summaryNotesRow" class="pt-2 border-t border-slate-200 text-xs text-slate-600">
+                    <span class="font-bold text-navy-900">Notes: </span><span id="summaryNotes"></span>
+                </div>
+            </div>
+
+            <p class="text-xs text-slate-600 text-center mb-6">
+                Our academic coordination team will respond promptly with the formal proposal or kit quotation. For immediate assistance, call <strong>+91-98898 66301</strong>.
+            </p>
+
+            <div class="flex flex-col sm:flex-row gap-3 no-print">
+                <button type="button" onclick="window.print()" class="flex-1 inline-flex items-center justify-center gap-2 bg-royal-600 hover:bg-royal-700 text-white text-sm font-semibold py-2.5 px-4 rounded-xl transition-colors">
+                    <i class="fa-solid fa-print"></i>
+                    <span>Print / Save Inquiry Summary</span>
+                </button>
+                <button type="button" onclick="closeConfirmationModal()" class="flex-1 inline-flex items-center justify-center gap-2 bg-slate-100 hover:bg-slate-200 text-navy-900 text-sm font-semibold py-2.5 px-4 rounded-xl transition-colors">
+                    <span>Close</span>
+                </button>
+            </div>
+        </div>
+    </div>
+
+    <!-- VANILLA JAVASCRIPT FOR ALL INTERACTIVE DATA & CONTROLS -->
+    <script>
+        // 1. 10 DIY STEM PROJECTS DATA
+        const stemProjects = [
+            {
+                no: 1, name: "Smart Traffic Light", classBadge: "Class 5–7", tiers: ["5-6", "7-8"],
+                concept: "Basic Electronics & Programming",
+                feature: "LED sequencing; pedestrian crossing button",
+                components: ["Arduino UNO/Nano", "Red/yellow/green LEDs", "220Ω resistors", "Breadboard", "Jumper wires", "Buzzer", "Push button"]
+            },
+            {
+                no: 2, name: "Automatic Rain Alarm", classBadge: "Class 5–7", tiers: ["5-6", "7-8"],
+                concept: "Sensors & Automation",
+                feature: "Detect water/rain and trigger alarm",
+                components: ["Arduino UNO/Nano", "Rain sensor module", "Buzzer", "LED", "220Ω resistor", "Breadboard", "Jumper wires"]
+            },
+            {
+                no: 3, name: "Obstacle Avoiding Robot", classBadge: "Class 6–9", tiers: ["5-6", "7-8", "9-10"],
+                concept: "Robotics & Sensors",
+                feature: "Detect obstacles and automatically change direction",
+                components: ["Arduino UNO", "2WD chassis", "2 DC gear motors", "L298N motor driver", "HC-SR04 ultrasonic sensor", "SG90 servo", "Battery pack", "Wheels", "Jumper wires"]
+            },
+            {
+                no: 4, name: "Bluetooth Controlled Car", classBadge: "Class 7–10", tiers: ["7-8", "9-10"],
+                concept: "Wireless Robotics",
+                feature: "Mobile control: Forward, Backward, Left, Right, Stop",
+                components: ["Arduino UNO", "HC-05 Bluetooth module", "L298N motor driver", "2 DC gear motors", "Robot chassis", "Wheels", "Battery", "Jumper wires", "Smartphone"]
+            },
+            {
+                no: 5, name: "Smart Automatic Dustbin", classBadge: "Class 6–9", tiers: ["5-6", "7-8", "9-10"],
+                concept: "Sensor & Servo Automation",
+                feature: "Hand detected → lid opens automatically",
+                components: ["Arduino UNO/Nano", "HC-SR04 ultrasonic sensor", "SG90 servo motor", "Small dustbin/container", "Battery/USB supply", "Jumper wires"]
+            },
+            {
+                no: 6, name: "Automatic Street Light", classBadge: "Class 6–9", tiers: ["5-6", "7-8", "9-10"],
+                concept: "Light Sensor & Energy Saving",
+                feature: "Dark → lights ON; bright → lights OFF",
+                components: ["Arduino UNO/Nano", "LDR sensor", "LEDs", "220Ω resistors", "Breadboard", "Jumper wires"]
+            },
+            {
+                no: 7, name: "Smart Plant Watering System", classBadge: "Class 7–10", tiers: ["7-8", "9-10"],
+                concept: "Smart Agriculture & Automation",
+                feature: "Dry soil → pump ON; wet soil → pump OFF",
+                components: ["Arduino UNO/Nano", "Soil moisture sensor", "Mini DC water pump", "Relay/MOSFET driver", "Water container", "Pipe", "Plant pot", "Battery/power supply"]
+            },
+            {
+                no: 8, name: "Fire-Fighting Robot", classBadge: "Class 8–12", tiers: ["7-8", "9-10", "11-12"],
+                concept: "Robotics & Safety Automation",
+                feature: "Detect fire, move toward it and spray water",
+                components: ["Arduino UNO", "2WD/4WD chassis", "DC gear motors", "L298N motor driver", "Flame sensor", "Servo motor", "Mini water pump", "Water container", "Relay/MOSFET", "Battery"]
+            },
+            {
+                no: 9, name: "Mini Robotic Arm", classBadge: "Class 9–12", tiers: ["9-10", "11-12"],
+                concept: "Mechanics & Servo Robotics",
+                feature: "Joystick-controlled pick-and-place operation",
+                components: ["Arduino UNO", "3–4 SG90/MG90S servo motors", "2 joystick modules", "Cardboard/acrylic/3D-printed arm", "Breadboard", "External 5V supply", "Jumper wires"]
+            },
+            {
+                no: 10, name: "Mini Autonomous Smart Car", classBadge: "Class 10–12", tiers: ["9-10", "11-12"],
+                concept: "Advanced Robotics & Autonomous Systems",
+                feature: "Manual, line following, obstacle avoidance, parking and wireless modes",
+                components: ["Arduino UNO/Nano/ESP32", "2WD/4WD chassis", "DC gear motors", "Motor driver", "HC-SR04 ultrasonic sensor", "IR line sensors", "Servo motor", "Bluetooth/Wi-Fi module", "Battery", "LEDs", "Buzzer"]
+            }
+        ];
+
+        // 2. 18-ITEM DRONE COMPONENTS DATA
+        const droneComponents = [
+            { no: 1, name: "Quadcopter frame", spec: "Plastic/Carbon 450-size educational frame", qty: "1", cat: "propulsion" },
+            { no: 2, name: "Brushless motors", spec: "A2212 1000KV–1400KV type", qty: "4", cat: "propulsion" },
+            { no: 3, name: "ESC", spec: "30A brushless motor speed controller", qty: "4", cat: "propulsion" },
+            { no: 4, name: "Propellers", spec: "CW + CCW propeller set", qty: "4 pairs", cat: "propulsion" },
+            { no: 5, name: "Flight controller", spec: "Basic educational flight controller", qty: "1", cat: "electronics" },
+            { no: 6, name: "Arduino/ESP32", spec: "Optional controller for STEM experiments", qty: "1", cat: "electronics" },
+            { no: 7, name: "RC transmitter + receiver", spec: "6-channel basic 2.4 GHz set", qty: "1 set", cat: "electronics" },
+            { no: 8, name: "Li-Po battery", spec: "3S 11.1V, approx. 1500–2200mAh", qty: "1", cat: "electronics" },
+            { no: 9, name: "Li-Po charger", spec: "Balance charger", qty: "1", cat: "electronics" },
+            { no: 10, name: "Power distribution board", spec: "PDB / power distribution wiring", qty: "1", cat: "electronics" },
+            { no: 11, name: "Battery connectors/wires", spec: "XT60, silicone wire, connectors", qty: "1 set", cat: "electronics" },
+            { no: 12, name: "Landing gear", spec: "Lightweight landing legs", qty: "1 set", cat: "propulsion" },
+            { no: 13, name: "Buzzer/LEDs", spec: "Status indication and training experiments", qty: "1 set", cat: "electronics" },
+            { no: 14, name: "Ultrasonic sensor", spec: "HC-SR04 for obstacle-detection experiments", qty: "1–2", cat: "sensors" },
+            { no: 15, name: "GPS module", spec: "NEO-6M or similar, optional", qty: "1", cat: "sensors" },
+            { no: 16, name: "Telemetry module", spec: "Optional wireless telemetry", qty: "1 set", cat: "sensors" },
+            { no: 17, name: "FPV camera", spec: "Optional low-cost training camera", qty: "1", cat: "sensors" },
+            { no: 18, name: "FPV monitor/goggles", spec: "Optional training display", qty: "1", cat: "sensors" }
+        ];
+
+        let activeProjectTier = 'all';
+        let activeDroneCat = 'all';
+
+        // Render 10 STEM Projects
+        function renderProjects() {
+            const grid = document.getElementById('projectsGrid');
+            const query = (document.getElementById('projectSearchInput').value || '').toLowerCase().trim();
+            const filtered = stemProjects.filter(p => {
+                const matchesTier = activeProjectTier === 'all' || p.tiers.includes(activeProjectTier);
+                const matchesQuery = !query || p.name.toLowerCase().includes(query) || p.concept.toLowerCase().includes(query) || p.components.join(' ').toLowerCase().includes(query);
+                return matchesTier && matchesQuery;
+            });
+
+            if (filtered.length === 0) {
+                grid.innerHTML = `<div class="col-span-full text-center py-10 text-slate-500 text-sm bg-white rounded-2xl border border-slate-200">No STEM projects matched your search. Try another filter or keyword.</div>`;
+                return;
+            }
+
+            grid.innerHTML = filtered.map(p => `
+                <article class="bg-white rounded-2xl border border-slate-200 shadow-card hover:shadow-soft transition-all p-6 flex flex-col">
+                    <div class="flex items-center justify-between gap-2 mb-3">
+                        <span class="text-xs font-extrabold text-slate-400">PROJECT #${String(p.no).padStart(2, '0')}</span>
+                        <span class="bg-sky-100 text-royal-700 text-xs font-bold px-2.5 py-1 rounded-full">${p.classBadge}</span>
+                    </div>
+                    <h3 class="text-lg font-extrabold text-navy-900 mb-1">${p.name}</h3>
+                    <div class="text-xs font-semibold text-amberbrand-600 mb-3">${p.concept}</div>
+                    <p class="text-sm text-slate-600 leading-relaxed flex-1 mb-5">
+                        <strong class="text-navy-900">Activity:</strong> ${p.feature}
+                    </p>
+                    <div class="flex items-center gap-2.5 pt-4 border-t border-slate-100">
+                        <button type="button" onclick="openComponentsModal(${p.no})"
+                                class="flex-1 py-2 px-3 rounded-xl bg-slate-100 hover:bg-slate-200 text-navy-900 text-xs font-bold transition-colors">
+                            <i class="fa-solid fa-list-check mr-1 text-royal-600"></i> View Components
+                        </button>
+                        <button type="button" onclick="inquireItem('DIY STEM Project Kits', 'STEM Project #${p.no}: ${p.name} (${p.classBadge})')"
+                                class="flex-1 py-2 px-3 rounded-xl bg-navy-900 hover:bg-royal-600 text-white text-xs font-bold transition-colors">
+                            Inquire for Kit
+                        </button>
+                    </div>
+                </article>
+            `).join('');
+        }
+
+        function filterProjects(tier, btn) {
+            activeProjectTier = tier;
+            document.querySelectorAll('.proj-filter-btn').forEach(b => {
+                b.classList.remove('bg-navy-900', 'text-white', 'font-bold');
+                b.classList.add('bg-slate-100', 'text-slate-700', 'font-semibold');
+            });
+            btn.classList.remove('bg-slate-100', 'text-slate-700', 'font-semibold');
+            btn.classList.add('bg-navy-900', 'text-white', 'font-bold');
+            renderProjects();
+        }
+
+        // Render 18-Item Drone Table
+        function renderDroneTable() {
+            const tbody = document.getElementById('droneTableBody');
+            const query = (document.getElementById('droneSearchInput').value || '').toLowerCase().trim();
+            const filtered = droneComponents.filter(c => {
+                const matchesCat = activeDroneCat === 'all' || c.cat === activeDroneCat;
+                const matchesQuery = !query || c.name.toLowerCase().includes(query) || c.spec.toLowerCase().includes(query);
+                return matchesCat && matchesQuery;
+            });
+
+            if (filtered.length === 0) {
+                tbody.innerHTML = `<tr><td colspan="4" class="py-6 text-center text-slate-500 text-sm">No drone components matched your search.</td></tr>`;
+                return;
+            }
+
+            tbody.innerHTML = filtered.map(c => `
+                <tr class="hover:bg-slate-50">
+                    <td class="py-3 px-4 font-bold text-slate-400">${c.no}</td>
+                    <td class="py-3 px-4 font-bold text-navy-900">${c.name}</td>
+                    <td class="py-3 px-4 text-slate-600">${c.spec}</td>
+                    <td class="py-3 px-4 font-semibold text-royal-700">${c.qty}</td>
+                </tr>
+            `).join('');
+        }
+
+        function filterDroneComponents(cat, btn) {
+            activeDroneCat = cat;
+            document.querySelectorAll('.drone-filter-btn').forEach(b => {
+                b.classList.remove('bg-navy-900', 'text-white', 'font-bold');
+                b.classList.add('bg-white', 'border', 'border-slate-200', 'text-slate-700', 'font-semibold');
+            });
+            btn.classList.remove('bg-white', 'border', 'border-slate-200', 'text-slate-700', 'font-semibold');
+            btn.classList.add('bg-navy-900', 'text-white', 'font-bold');
+            renderDroneTable();
+        }
+
+        // Open Components Modal
+        function openComponentsModal(projectNo) {
+            const p = stemProjects.find(item => item.no === projectNo);
+            if (!p) return;
+            document.getElementById('compModalClass').textContent = `Project #${p.no} • ${p.classBadge}`;
+            document.getElementById('compModalTitle').textContent = p.name;
+            document.getElementById('compModalConcept').textContent = p.concept;
+            document.getElementById('compModalList').innerHTML = p.components.map(c => `<li>${c}</li>`).join('');
+            document.getElementById('compModalInquireBtn').onclick = () => {
+                closeComponentsModal();
+                inquireItem('DIY STEM Project Kits', `STEM Project #${p.no}: ${p.name} (${p.classBadge})`);
+            };
+            document.getElementById('componentsModal').classList.remove('hidden');
+        }
+
+        function closeComponentsModal() {
+            document.getElementById('componentsModal').classList.add('hidden');
+        }
+
+        // Auto-fill Proposal Form & Smooth Scroll
+        function inquireItem(type, note) {
+            const typeSelect = document.getElementById('inquiryType');
+            const notesField = document.getElementById('inquiryNotes');
+            if (typeSelect) typeSelect.value = type;
+            if (notesField) notesField.value = `Interested in: ${note}`;
+            document.getElementById('proposal').scrollIntoView({ behavior: 'smooth' });
+        }
+
+        // Workshop Tab Switcher
+        function switchWorkshopTab(tab) {
+            const schoolBtn = document.getElementById('tabSchoolBtn');
+            const collegeBtn = document.getElementById('tabCollegeBtn');
+            const schoolContent = document.getElementById('tabSchoolContent');
+            const collegeContent = document.getElementById('tabCollegeContent');
+
+            if (tab === 'school') {
+                schoolContent.classList.remove('hidden');
+                collegeContent.classList.add('hidden');
+                schoolBtn.classList.add('bg-navy-900', 'text-white', 'shadow-sm');
+                schoolBtn.classList.remove('text-slate-600');
+                collegeBtn.classList.remove('bg-navy-900', 'text-white', 'shadow-sm');
+                collegeBtn.classList.add('text-slate-600');
+            } else {
+                collegeContent.classList.remove('hidden');
+                schoolContent.classList.add('hidden');
+                collegeBtn.classList.add('bg-navy-900', 'text-white', 'shadow-sm');
+                collegeBtn.classList.remove('text-slate-600');
+                schoolBtn.classList.remove('bg-navy-900', 'text-white', 'shadow-sm');
+                schoolBtn.classList.add('text-slate-600');
+            }
+        }
+
+        // Gallery Filter & Lightbox
+        function filterGallery(category, clickedBtn) {
+            document.querySelectorAll('.gallery-filter-btn').forEach(btn => {
+                btn.classList.remove('bg-navy-900', 'text-white');
+                btn.classList.add('bg-slate-100', 'text-slate-700');
+            });
+            clickedBtn.classList.remove('bg-slate-100', 'text-slate-700');
+            clickedBtn.classList.add('bg-navy-900', 'text-white');
+
+            document.querySelectorAll('.gallery-item').forEach(item => {
+                item.classList.toggle('hidden', category !== 'all' && item.dataset.category !== category);
+            });
+        }
+
+        function openLightbox(imgUrl, caption) {
+            document.getElementById('lightboxImg').src = imgUrl;
+            document.getElementById('lightboxCaption').textContent = caption;
+            document.getElementById('lightboxModal').classList.remove('hidden');
+        }
+        function closeLightbox() {
+            document.getElementById('lightboxModal').classList.add('hidden');
+        }
+
+        // FAQ Accordion Toggle
+        function toggleFaq(btn) {
+            const answer = btn.nextElementSibling;
+            const icon = btn.querySelector('i');
+            const isOpen = !answer.classList.contains('hidden');
+            answer.classList.toggle('hidden');
+            icon.style.transform = isOpen ? 'rotate(0deg)' : 'rotate(180deg)';
+        }
+
+        function closeConfirmationModal() {
+            document.getElementById('confirmationModal').classList.add('hidden');
+        }
+
+        // DOMContentLoaded Initialization
+        document.addEventListener('DOMContentLoaded', () => {
+            renderProjects();
+            renderDroneTable();
+
+            // Mobile Menu Toggle
+            const mobileMenuBtn = document.getElementById('mobileMenuBtn');
+            const mobileMenu = document.getElementById('mobileMenu');
+            const menuIcon = document.getElementById('menuIcon');
+            function toggleMobileMenu() {
+                const isHidden = mobileMenu.classList.contains('hidden');
+                mobileMenu.classList.toggle('hidden');
+                mobileMenuBtn.setAttribute('aria-expanded', isHidden ? 'true' : 'false');
+                menuIcon.className = isHidden ? 'fa-solid fa-xmark text-xl' : 'fa-solid fa-bars text-xl';
+            }
+            mobileMenuBtn.addEventListener('click', toggleMobileMenu);
+            document.querySelectorAll('.mobile-nav-link').forEach(link => {
+                link.addEventListener('click', () => {
+                    if (!mobileMenu.classList.contains('hidden')) toggleMobileMenu();
+                });
+            });
+
+            // Scroll Reveal Observer
+            const revealObserver = new IntersectionObserver((entries) => {
+                entries.forEach(entry => {
+                    if (entry.isIntersecting) {
+                        entry.target.classList.add('active');
+                        revealObserver.unobserve(entry.target);
+                    }
+                });
+            }, { threshold: 0.1 });
+            document.querySelectorAll('.reveal').forEach(el => revealObserver.observe(el));
+
+            // Form Submission
+            document.getElementById('proposalForm').addEventListener('submit', (e) => {
+                e.preventDefault();
+                try {
+                    const refId = `DRCTA/WS/2026-27/${Math.floor(100 + Math.random() * 900)}`;
+                    document.getElementById('summaryRefId').textContent = refId;
+                    document.getElementById('summaryType').textContent = document.getElementById('inquiryType').value;
+                    document.getElementById('summaryInst').textContent = document.getElementById('instName').value.trim();
+                    document.getElementById('summaryPerson').textContent = document.getElementById('contactPerson').value.trim();
+                    document.getElementById('summaryCity').textContent = document.getElementById('districtCity').value.trim();
+                    const notes = document.getElementById('inquiryNotes').value.trim();
+                    document.getElementById('summaryNotes').textContent = notes || 'Standard institutional proposal requested.';
+                    document.getElementById('confirmationModal').classList.remove('hidden');
+                    e.target.reset();
+                } catch (err) {
+                    console.error('Error submitting form:', err);
+                }
+            });
+
+            // Close Modals on Escape
+            document.addEventListener('keydown', (e) => {
+                if (e.key === 'Escape') {
+                    closeComponentsModal();
+                    closeLightbox();
+                    closeConfirmationModal();
+                }
+            });
+        });
+    </script>
+</body>
+</html>
